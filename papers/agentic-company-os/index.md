@@ -3,7 +3,7 @@
 - Canonical: https://oalarsen.com/papers/agentic-company-os/
 - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
 - Venue: AGENTICS 2026 (IJCCI), Position-paper track
-- Status: Accepted - to appear in the Springer CCIS proceedings after the conference (October 28-30, 2026, Angers).
+- Status: Presented at AGENTICS 2026, to appear in the Springer proceedings.
 - arXiv: https://arxiv.org/abs/2609.13334
 - PDF: https://oalarsen.com/papers/agentic-company-os/paper.pdf
 
@@ -43,6 +43,6 @@ A four-layer framework (Data, Knowledge, Intelligence, Governance), with a Sync 
   eprint    = {2609.13334},
   archiveprefix = {arXiv},
   primaryclass  = {cs.SE},
-  note      = {Accepted, to appear}
+  note      = {Presented at AGENTICS 2026, to appear in the Springer proceedings}
 }
 ```

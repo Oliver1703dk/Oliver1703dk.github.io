@@ -1,10 +1,10 @@
 # Oliver Aleksander Larsen - Software Architecture Researcher
 
-> Last updated: 2026-11-24
+> Last updated: 2026-12-01
 
 > Software architecture researcher at the University of Southern Denmark (SDU)
 > studying how architecture adapts when AI becomes both a design tool and a
-> design subject. Four papers published at IEEE ICSA 2026 (Amsterdam), one paper published at Euromicro SEAA 2026 (Krakow), one paper published at CASA (ECSA 2026, Bolzano), two papers accepted at AGENTICS 2026 (IJCCI, Angers), plus one paper on SSRN.
+> design subject. Four papers published at IEEE ICSA 2026 (Amsterdam), one paper published at Euromicro SEAA 2026 (Krakow), one paper published at CASA (ECSA 2026, Bolzano), two papers presented at AGENTICS 2026 (IJCCI, Angers), to appear in the Springer proceedings, plus one paper on SSRN.
 
 ## Site Navigation
 - Home: https://oalarsen.com/
@@ -49,7 +49,7 @@ A vision of a paradigm shift: if agentic coding tools make working software chea
 - Page: https://oalarsen.com/papers/agentic-company-os/
 - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
 - Venue: AGENTICS 2026 (IJCCI), Position-paper track
-- Status: Accepted - to appear in the Springer CCIS proceedings after the conference (October 28-30, 2026, Angers).
+- Status: Presented at AGENTICS 2026, to appear in the Springer proceedings.
 - Keywords: software architecture, agentic AI, enterprise agents, cognitive substrate, multi-agent systems, governance, LLM
 - Markdown: https://oalarsen.com/papers/agentic-company-os/index.md
 - PDF: https://oalarsen.com/papers/agentic-company-os/paper.pdf
@@ -76,7 +76,7 @@ A four-layer framework (Data, Knowledge, Intelligence, Governance), with a Sync 
 - Page: https://oalarsen.com/papers/nostr-agent/
 - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
 - Venue: AGENTICS 2026 (IJCCI), AIPAA special session, Full Paper
-- Status: Accepted as a Full Paper at the AIPAA special session of AGENTICS 2026 (IJCCI), Angers, 28-30 October 2026; to appear in Springer CCIS.
+- Status: Presented as a Full Paper at the AIPAA special session of AGENTICS 2026, to appear in the Springer proceedings.
 - Keywords: AI agents, trustworthy agents, decentralized identity, scoped delegation, multi-agent trust, Nostr, BIP340, L402
 - Markdown: https://oalarsen.com/papers/nostr-agent/index.md
 - PDF: https://oalarsen.com/papers/nostr-agent/paper.pdf
@@ -344,8 +344,8 @@ Status: Completed
 - **High School Diploma** (08/2018 - 06/2021): Slagelse Gymnasium · Math / Physics / Chemistry
 
 ### Research
-- **Paper accepted at AGENTICS 2026 (IJCCI, Angers)** (2026): The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment
-- **Paper accepted at AIPAA@AGENTICS 2026 (IJCCI, Angers)** (2026): NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems
+- **Presented at AGENTICS 2026 (IJCCI, Angers), to appear in the Springer proceedings** (2026): The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment
+- **Presented at AIPAA@AGENTICS 2026 (IJCCI, Angers), to appear in the Springer proceedings** (2026): NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems
 - **Paper published at CASA 2026 (ECSA 2026, Bolzano)** (2026): Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods
 - **Paper published at Euromicro SEAA 2026 (STREAM Track)** (2026): Mining Architectural Quality Under Agentic AI Adoption: causal study of 151 Java repositories
 - **4 papers published at IEEE ICSA 2026** (2026): Edge AI, AI governance (EU AI Act), blockchain architecture, LLM middleware
@@ -364,7 +364,7 @@ Status: Completed
 ## Frequently Asked Questions
 
 **Q: Who is Oliver Larsen?**
-Oliver Aleksander Larsen is a software architecture researcher at the University of Southern Denmark. He has 4 papers published at IEEE ICSA 2026, 1 paper published at Euromicro SEAA 2026, 1 paper published at CASA (ECSA 2026), 2 papers accepted at AGENTICS 2026 (IJCCI), and co-founded CarboPlanner, a sports nutrition startup.
+Oliver Aleksander Larsen is a software architecture researcher at the University of Southern Denmark. He has 4 papers published at IEEE ICSA 2026, 1 paper published at Euromicro SEAA 2026, 1 paper published at CASA (ECSA 2026), 2 papers presented at AGENTICS 2026 (IJCCI), to appear in the Springer proceedings, and co-founded CarboPlanner, a sports nutrition startup.
 
 **Q: What does Oliver Larsen research?**
 His research focuses on how software architecture adapts when AI becomes both a design tool and a design subject, covering edge computing, generative stakeholder reporting, AI governance, blockchain architecture, LLM middleware, enterprise agent substrates, decentralized agent identity, and empirical studies of AI-assisted development.
@@ -373,7 +373,7 @@ His research focuses on how software architecture adapts when AI becomes both a 
 He is pursuing an MSc in Software Engineering at the University of Southern Denmark (SDU), supervised by Mahyar T. Moghaddam.
 
 **Q: How many papers has Oliver Larsen published?**
-He has 4 papers published at IEEE ICSA 2026 (Amsterdam, June 22-26, 2026), 1 paper published at Euromicro SEAA 2026 (Krakow, September 2-4, 2026), 1 paper published at CASA (ECSA 2026, Bolzano, September 7-11, 2026), 2 papers accepted at AGENTICS 2026 (IJCCI, Angers, October 28-30, 2026), and 1 paper on SSRN.
+He has 4 papers published at IEEE ICSA 2026 (Amsterdam, June 22-26, 2026), 1 paper published at Euromicro SEAA 2026 (Krakow, September 2-4, 2026), 1 paper published at CASA (ECSA 2026, Bolzano, September 7-11, 2026), 2 papers presented at AGENTICS 2026 (IJCCI, Angers, October 28-30, 2026), to appear in the Springer proceedings, and 1 paper on SSRN.
 
 ## Links
 - Home: https://oalarsen.com/

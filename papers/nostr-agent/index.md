@@ -3,7 +3,7 @@
 - Canonical: https://oalarsen.com/papers/nostr-agent/
 - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
 - Venue: AGENTICS 2026 (IJCCI), AIPAA special session, Full Paper
-- Status: Accepted as a Full Paper at the AIPAA special session of AGENTICS 2026 (IJCCI), Angers, 28-30 October 2026; to appear in Springer CCIS.
+- Status: Presented as a Full Paper at the AIPAA special session of AGENTICS 2026, to appear in the Springer proceedings.
 - arXiv: https://arxiv.org/abs/2609.22944
 - PDF: https://oalarsen.com/papers/nostr-agent/paper.pdf
 - Code: https://github.com/Oliver1703dk/agentics2026-replication-package
@@ -45,6 +45,6 @@ With a mixed-method design: ATAM quality analysis plus a two-round mini-Delphi p
   eprint    = {2609.22944},
   archivePrefix = {arXiv},
   primaryClass  = {cs.SE},
-  note      = {Accepted to appear}
+  note      = {Presented at AGENTICS 2026, to appear in the Springer proceedings}
 }
 ```
