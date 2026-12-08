@@ -36,7 +36,7 @@ With a staggered difference-in-differences design and the Borusyak imputation es
 
 ## Cite this
 
-Larsen, O. A., & Moghaddam, M. T. (2026). Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories. In Software Engineering and Advanced Applications (Lecture Notes in Computer Science, Vol. 16864, pp. 500-516). Springer. https://doi.org/10.1007/978-3-032-36587-3_34
+Larsen, O. A., & Moghaddam, M. T. (2027). Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories. In Software Engineering and Advanced Applications (Lecture Notes in Computer Science, Vol. 16864, pp. 500-516). Springer. https://doi.org/10.1007/978-3-032-36587-3_34
 
 ```bibtex
 @inproceedings{larsen2026mining,
@@ -48,7 +48,7 @@ Larsen, O. A., & Moghaddam, M. T. (2026). Mining Architectural Quality Under Age
   series    = {Lecture Notes in Computer Science},
   volume    = {16864},
   pages     = {500--516},
-  year      = {2026},
+  year      = {2027},
   publisher = {Springer},
   doi       = {10.1007/978-3-032-36587-3_34},
   isbn      = {978-3-032-36587-3},

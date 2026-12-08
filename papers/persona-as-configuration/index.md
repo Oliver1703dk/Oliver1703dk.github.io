@@ -35,7 +35,7 @@ A structured expert review rated it favourably across five ISO/IEC 25010-aligned
 
 ## Cite this
 
-Larsen, O. A., Santilli, T., Daghero, F., & Moghaddam, M. T. (2026). Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods. In Software Architecture. ECSA 2026 Tracks and Workshops (Lecture Notes in Computer Science, Vol. 16991, pp. 115-131). Springer. https://doi.org/10.1007/978-3-032-39143-8_12
+Larsen, O. A., Santilli, T., Daghero, F., & Moghaddam, M. T. (2027). Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods. In Software Architecture. ECSA 2026 Tracks and Workshops (Lecture Notes in Computer Science, Vol. 16991, pp. 115-131). Springer. https://doi.org/10.1007/978-3-032-39143-8_12
 
 ```bibtex
 @inproceedings{larsen2026persona,
@@ -49,7 +49,7 @@ Larsen, O. A., Santilli, T., Daghero, F., & Moghaddam, M. T. (2026). Persona-as-
   series    = {Lecture Notes in Computer Science},
   volume    = {16991},
   pages     = {115--131},
-  year      = {2026},
+  year      = {2027},
   publisher = {Springer},
   doi       = {10.1007/978-3-032-39143-8_12},
   isbn      = {978-3-032-39143-8},
