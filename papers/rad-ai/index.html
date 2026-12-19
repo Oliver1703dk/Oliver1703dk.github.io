@@ -3,19 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RAD-AI: Rethinking Architecture Documentation | ICSA 2026</title>
-    <meta name="description" content="IEEE ICSA 2026 paper by Oliver Aleksander Larsen and Mahyar T. Moghaddam. A backward-compatible extension of arc42 and C4 for AI-augmented ecosystems, increasing EU AI Act Annex IV documentation addressability from ~36% to ~93%, validated on Uber Michelangelo and Netflix Metaflow.">
+    <title>RAD-AI: Rethinking Architecture Documentation for ... | Oliver Larsen</title>
+    <meta name="description" content="IEEE ICSA 2026 RAD-AI extends arc42 and C4. Six practitioners rated EU AI Act Annex IV documentation coverage at about 93%, up from about 36%.">
     <link rel="canonical" href="https://oalarsen.com/papers/rad-ai/">
 
     <!-- Highwire Press (Google Scholar) -->
     <meta name="citation_title" content="RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems">
     <meta name="citation_author" content="Larsen, Oliver Aleksander">
+    <meta name="citation_author_institution" content="University of Southern Denmark">
     <meta name="citation_author_orcid" content="https://orcid.org/0009-0003-6944-2560">
     <meta name="citation_author" content="Moghaddam, Mahyar T.">
+    <meta name="citation_author_institution" content="University of Southern Denmark">
     <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-5028-7546">
     <meta name="citation_publication_date" content="2026">
-    <meta name="citation_online_date" content="2026/3/30">
-    <meta name="citation_conference_title" content="2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)">
+    <meta name="citation_online_date" content="2026/03/30">
+    <meta name="citation_conference_title" content="ANGE 2026 Workshop at IEEE ICSA 2026">
     <meta name="citation_language" content="en">
     <meta name="citation_arxiv_id" content="2603.28735">
     <meta name="citation_doi" content="10.1109/icsa-c68850.2026.00054">
@@ -29,7 +31,7 @@
 
     <!-- Open Graph -->
     <meta property="og:title" content="RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems">
-    <meta property="og:description" content="A backward-compatible extension of arc42 and C4 for AI-augmented ecosystems, increasing EU AI Act Annex IV documentation addressability from ~36% to ~93%, validated on Uber Michelangelo and Netflix Metaflow.">
+    <meta property="og:description" content="IEEE ICSA 2026 RAD-AI extends arc42 and C4. Six practitioners rated EU AI Act Annex IV documentation coverage at about 93%, up from about 36%.">
     <meta property="og:url" content="https://oalarsen.com/papers/rad-ai/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Oliver Aleksander Larsen">
@@ -37,12 +39,12 @@
     <meta property="og:image:width" content="800">
     <meta property="og:image:height" content="800">
     <meta property="article:published_time" content="2026-03">
-    <meta property="article:modified_time" content="2026-12-01">
+    <meta property="article:modified_time" content="2026-12-19">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems">
-    <meta name="twitter:description" content="A backward-compatible extension of arc42 and C4 for AI-augmented ecosystems, increasing EU AI Act Annex IV documentation addressability from ~36% to ~93%, validated on Uber Michelangelo and Netflix Metaflow.">
+    <meta name="twitter:description" content="IEEE ICSA 2026 RAD-AI extends arc42 and C4. Six practitioners rated EU AI Act Annex IV documentation coverage at about 93%, up from about 36%.">
     <meta name="twitter:site" content="@OLarsen02">
     <meta name="twitter:image" content="https://oalarsen.com/assets/img/prof_pic.jpg">
 
@@ -63,16 +65,18 @@
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
+  "@id": "https://oalarsen.com/papers/rad-ai/#article",
   "name": "RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems",
   "headline": "RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems",
   "author": [
     {
       "@type": "Person",
       "name": "Oliver Aleksander Larsen",
-      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "@id": "https://oalarsen.com/#person",
+      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     },
@@ -82,39 +86,28 @@
       "sameAs": "https://orcid.org/0000-0001-5028-7546",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     }
   ],
   "datePublished": "2026-03",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-19",
   "abstract": "AI-augmented ecosystems (interconnected systems where multiple AI components interact through shared data and infrastructure) are becoming the architectural norm for smart cities, autonomous fleets, and intelligent platforms. Yet the architecture documentation frameworks practitioners rely on, arc42 and the C4 model, were designed for deterministic software and cannot capture probabilistic behavior, data-dependent evolution, or dual ML/software lifecycles. This gap carries regulatory consequence: the EU AI Act (Regulation 2024/1689) mandates technical documentation through Annex IV that no existing framework provides structured support for, with enforcement for high-risk systems beginning August 2, 2026. We present RAD-AI, a backward-compatible extension framework that augments arc42 with eight AI-specific sections and C4 with three diagram extensions, complemented by a systematic EU AI Act Annex IV compliance mapping. A regulatory coverage assessment with six experienced software-architecture practitioners provides preliminary evidence that RAD-AI increases Annex IV addressability from approximately 36% to 93% (mean rating) and demonstrates substantial improvement over existing frameworks. Comparative analysis on two production AI platforms (Uber Michelangelo, Netflix Metaflow) captures eight additional AI-specific concerns missed by standard frameworks and demonstrates that documentation deficiencies are structural rather than domain-specific. An illustrative smart mobility ecosystem case study reveals ecosystem-level concerns, including cascading drift and differentiated compliance obligations, that are invisible under standard notation.",
   "keywords": "software architecture, architecture documentation, AI-augmented systems, arc42, C4 model, EU AI Act, machine learning, architecture decision records, ecosystems",
-  "pageStart": "229",
-  "pageEnd": "236",
-  "isPartOf": [
-    {
-      "@type": "Book",
-      "name": "2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)",
-      "publisher": {
-        "@type": "Organization",
-        "name": "IEEE"
-      }
-    },
-    {
-      "@type": "CreativeWork",
-      "name": "ANGE 2026 Workshop at IEEE ICSA 2026",
-      "location": {
-        "@type": "Place",
-        "name": "Amsterdam, Netherlands",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Amsterdam",
-          "addressCountry": "NL"
-        }
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "ANGE 2026 Workshop at IEEE ICSA 2026",
+    "location": {
+      "@type": "Place",
+      "name": "Amsterdam, Netherlands",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Amsterdam",
+        "addressCountry": "NL"
       }
     }
-  ],
+  },
   "url": "https://oalarsen.com/papers/rad-ai/",
   "publisher": {
     "@type": "Organization",
@@ -145,7 +138,37 @@
     "contentUrl": "https://oalarsen.com/papers/rad-ai/paper.pdf",
     "encodingFormat": "application/pdf"
   },
-  "codeRepository": "https://github.com/Oliver1703dk/RAD-AI"
+  "subjectOf": {
+    "@type": "SoftwareSourceCode",
+    "name": "Code for RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems",
+    "codeRepository": "https://github.com/Oliver1703dk/RAD-AI",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Oliver Aleksander Larsen",
+        "@id": "https://oalarsen.com/#person",
+        "sameAs": "https://orcid.org/0009-0003-6944-2560",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "@id": "https://ror.org/03yrrjy16",
+          "name": "University of Southern Denmark"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Mahyar T. Moghaddam",
+        "sameAs": "https://orcid.org/0000-0001-5028-7546",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "@id": "https://ror.org/03yrrjy16",
+          "name": "University of Southern Denmark"
+        }
+      }
+    ],
+    "about": {
+      "@id": "https://oalarsen.com/papers/rad-ai/#article"
+    }
+  }
 }
     </script>
 
@@ -183,51 +206,6 @@
 }
     </script>
 
-    <!-- JSON-LD: Dataset (public code / replication package) -->
-    <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Dataset",
-  "name": "Public code for RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems",
-  "description": "Public code repository for the paper RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems.",
-  "url": "https://github.com/Oliver1703dk/RAD-AI",
-  "identifier": "https://github.com/Oliver1703dk/RAD-AI",
-  "creator": [
-    {
-      "@type": "Person",
-      "name": "Oliver Aleksander Larsen",
-      "sameAs": "https://orcid.org/0009-0003-6944-2560",
-      "@id": "https://oalarsen.com/#person",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Southern Denmark"
-      }
-    },
-    {
-      "@type": "Person",
-      "name": "Mahyar T. Moghaddam",
-      "sameAs": "https://orcid.org/0000-0001-5028-7546",
-      "affiliation": {
-        "@type": "CollegeOrUniversity",
-        "name": "University of Southern Denmark"
-      }
-    }
-  ],
-  "license": [
-    "https://opensource.org/licenses/MIT"
-  ],
-  "citation": "https://doi.org/10.1109/icsa-c68850.2026.00054",
-  "isAccessibleForFree": true,
-  "distribution": [
-    {
-      "@type": "DataDownload",
-      "contentUrl": "https://github.com/Oliver1703dk/RAD-AI/archive/refs/heads/main.zip",
-      "encodingFormat": "application/zip"
-    }
-  ]
-}
-    </script>
-
     <!-- JSON-LD: BreadcrumbList -->
     <script type="application/ld+json">
 {
@@ -249,7 +227,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems",
+      "name": "RAD-AI: Rethinking Architecture Documentation for AI-Augm...",
       "item": "https://oalarsen.com/papers/rad-ai/"
     }
   ]
@@ -282,7 +260,6 @@
     <link rel="stylesheet" crossorigin href="/assets/index-BrQHhk5d.css">
     <link rel="alternate" type="application/atom+xml" title="Oliver Larsen - Research Papers" href="https://oalarsen.com/feed.xml">
     <link rel="alternate" type="text/plain" href="https://oalarsen.com/llms.txt" title="LLM-readable content">
-    <link rel="describedby" href="https://oalarsen.com/llms.txt" type="text/markdown">
     <meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
     <link rel="alternate" type="text/markdown" href="https://oalarsen.com/papers/rad-ai/index.md" title="Markdown">
@@ -299,18 +276,16 @@
     <article>
         <h1>RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems</h1>
         <div class="meta">
-            <p><strong>Authors:</strong> Oliver Aleksander Larsen, Mahyar T. Moghaddam</p>
+            <p><strong>Authors:</strong> Oliver Aleksander Larsen (<a href="https://orcid.org/0009-0003-6944-2560">ORCID</a>), Mahyar T. Moghaddam (<a href="https://orcid.org/0000-0001-5028-7546">ORCID</a>)</p>
             <p><strong>Venue:</strong> ANGE 2026 Workshop at IEEE ICSA 2026</p>
             <p><strong>Status:</strong> Published in the 2026 IEEE ICSA Companion (ICSA-C) proceedings on IEEE Xplore</p>
-            <p><strong>Version of record:</strong> <a href="https://doi.org/10.1109/icsa-c68850.2026.00054">2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C), pp. 229-236, IEEE</a>. The PDF on this page is the authors' accepted manuscript.</p>
         </div>
 
         <section>
             <h2>Cite this</h2>
+            
             <p>Larsen, O. A., &amp; Moghaddam, M. T. (2026). RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 229-236). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00054</p>
-            <p><strong>DOI:</strong> <a href="https://doi.org/10.1109/icsa-c68850.2026.00054">https://doi.org/10.1109/icsa-c68850.2026.00054</a></p>
-            <p><strong>arXiv:</strong> <a href="https://arxiv.org/abs/2603.28735">https://arxiv.org/abs/2603.28735</a></p>
-            <p><strong>IEEE Xplore:</strong> <a href="https://ieeexplore.ieee.org/document/11641201">https://ieeexplore.ieee.org/document/11641201</a></p>
+            <p><a href="https://oalarsen.com/papers/rad-ai/citation.bib">BibTeX</a> · <a href="https://oalarsen.com/papers/rad-ai/citation.csl.json">CSL-JSON</a> · <a href="https://oalarsen.com/papers/rad-ai/citation.ris">RIS</a> · <a href="https://oalarsen.com/papers/rad-ai/index.md">Markdown</a></p>
             <pre><code>@inproceedings{larsen2026radai,
   title     = {RAD-AI: Rethinking Architecture Documentation
                for AI-Augmented Ecosystems},
@@ -323,7 +298,7 @@
   pages     = {229--236},
   eprint    = {2603.28735},
   archiveprefix = {arXiv},
-  primaryclass  = {cs.SE},
+  primaryclass  = {cs.SE}
 }</code></pre>
         </section>
 
@@ -332,6 +307,10 @@
             <p>A backward-compatible extension of arc42 and C4 for AI-augmented ecosystems, increasing EU AI Act Annex IV documentation addressability from ~36% to ~93%, validated on Uber Michelangelo and Netflix Metaflow.</p>
         </section>
 
+        <section>
+            <h2>Key Findings &amp; Evaluation Scope</h2>
+            <ul><li>RAD-AI adds eight sections to arc42 and three diagram extensions to C4.</li><li>Six practitioners rated mean Annex IV addressability at approximately 93%, up from 36%. This preliminary assessment measures documentation coverage.</li><li>The comparison examined Uber Michelangelo and Netflix Metaflow.</li></ul>
+        </section>
         <section>
             <h2>Abstract</h2>
             <p>AI-augmented ecosystems (interconnected systems where multiple AI components interact through shared data and infrastructure) are becoming the architectural norm for smart cities, autonomous fleets, and intelligent platforms. Yet the architecture documentation frameworks practitioners rely on, arc42 and the C4 model, were designed for deterministic software and cannot capture probabilistic behavior, data-dependent evolution, or dual ML/software lifecycles. This gap carries regulatory consequence: the EU AI Act (Regulation 2024/1689) mandates technical documentation through Annex IV that no existing framework provides structured support for, with enforcement for high-risk systems beginning August 2, 2026. We present RAD-AI, a backward-compatible extension framework that augments arc42 with eight AI-specific sections and C4 with three diagram extensions, complemented by a systematic EU AI Act Annex IV compliance mapping. A regulatory coverage assessment with six experienced software-architecture practitioners provides preliminary evidence that RAD-AI increases Annex IV addressability from approximately 36% to 93% (mean rating) and demonstrates substantial improvement over existing frameworks. Comparative analysis on two production AI platforms (Uber Michelangelo, Netflix Metaflow) captures eight additional AI-specific concerns missed by standard frameworks and demonstrates that documentation deficiencies are structural rather than domain-specific. An illustrative smart mobility ecosystem case study reveals ecosystem-level concerns, including cascading drift and differentiated compliance obligations, that are invisible under standard notation.</p>
@@ -344,7 +323,7 @@
 
         <section>
             <h2>Resources</h2>
-            <p><strong>PDF (authors' accepted manuscript):</strong> <a href="https://oalarsen.com/papers/rad-ai/paper.pdf">https://oalarsen.com/papers/rad-ai/paper.pdf</a></p>
+            <p><strong>PDF:</strong> <a href="https://oalarsen.com/papers/rad-ai/paper.pdf">https://oalarsen.com/papers/rad-ai/paper.pdf</a></p>
             <p><strong>Markdown:</strong> <a href="https://oalarsen.com/papers/rad-ai/index.md">https://oalarsen.com/papers/rad-ai/index.md</a></p>
             <p><strong>arXiv:</strong> <a href="https://arxiv.org/abs/2603.28735">https://arxiv.org/abs/2603.28735</a></p>
             <p><strong>DOI:</strong> <a href="https://doi.org/10.1109/icsa-c68850.2026.00054">https://doi.org/10.1109/icsa-c68850.2026.00054</a></p>
@@ -375,12 +354,15 @@
       </details>
         </section>
 
-        
+        <section>
+            <h2>Related Research</h2>
+            <ul><li><a href="/papers/sagai-mid/">SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability</a></li><li><a href="/papers/agentic-ai-architecture/">Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories</a></li><li><a href="/papers/persona-as-configuration/">Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods</a></li></ul>
+        </section>
     </article>
     </div>
     
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-DHmQGqGv.js"></script>
+    <script type="module" crossorigin src="/assets/index-Brnx7tfE.js"></script>
     <script>
       if (document.getElementById('root')) {
         new MutationObserver(function(m, o) {

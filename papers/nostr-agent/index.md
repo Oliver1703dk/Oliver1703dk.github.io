@@ -1,17 +1,65 @@
+---
+title: "NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems"
+authors: ["Oliver Aleksander Larsen","Mahyar T. Moghaddam"]
+venue: "AGENTICS 2026 (IJCCI)"
+year: 2026
+status: "Presented"
+doi: null
+arxiv: "2609.22944"
+canonical: "https://oalarsen.com/papers/nostr-agent/"
+bibtex: "https://oalarsen.com/papers/nostr-agent/citation.bib"
+csl_json: "https://oalarsen.com/papers/nostr-agent/citation.csl.json"
+ris: "https://oalarsen.com/papers/nostr-agent/citation.ris"
+keywords: ["AI agents","trustworthy agents","decentralized identity","scoped delegation","multi-agent trust","Nostr","BIP340","L402"]
+orcids: [{"name":"Oliver Aleksander Larsen","orcid":"https://orcid.org/0009-0003-6944-2560"},{"name":"Mahyar T. Moghaddam","orcid":"https://orcid.org/0000-0001-5028-7546"}]
+---
+
 # NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems
 
 - Canonical: https://oalarsen.com/papers/nostr-agent/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
-- Venue: AGENTICS 2026 (IJCCI), AIPAA special session, Full Paper
-- Status: Presented as a Full Paper at the AIPAA special session of AGENTICS 2026, to appear in the Springer proceedings.
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
+- Venue: AGENTICS 2026 (IJCCI)
+- Status: Presented at AGENTICS 2026 (IJCCI)
 - arXiv: https://arxiv.org/abs/2609.22944
 - PDF: https://oalarsen.com/papers/nostr-agent/paper.pdf
 - Code: https://github.com/Oliver1703dk/agentics2026-replication-package
-- Zenodo: https://doi.org/10.5281/zenodo.22744262
+- Replication package DOI (not paper DOI): https://doi.org/10.5281/zenodo.22744262
+
+## Cite this
+
+Presented at AGENTICS 2026; Springer proceedings forthcoming; cite the arXiv preprint.
+
+[BibTeX](https://oalarsen.com/papers/nostr-agent/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/nostr-agent/citation.csl.json) · [RIS](https://oalarsen.com/papers/nostr-agent/citation.ris) · [Markdown](https://oalarsen.com/papers/nostr-agent/index.md)
+
+```bibtex
+@misc{larsen2026nostragent,
+  title     = {NostrAgent: A Decentralized Identity and Delegation Architecture for
+               Sovereign Agentic Systems},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  year      = {2026},
+  eprint    = {2609.22944},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  url       = {https://arxiv.org/abs/2609.22944},
+  note      = {Presented at AGENTICS 2026 (IJCCI)}
+}
+```
 
 ## TL;DR
 
 NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).
+
+## Keywords
+
+AI agents, trustworthy agents, decentralized identity, scoped delegation, multi-agent trust, Nostr, BIP340, L402
+
+## Key Findings & Evaluation Scope
+
+- The Python prototype uses Nostr relays for identity, delegation, trust, discovery and payment coordination.
+- Offline verification took less than a millisecond. Median L402 settlement took 157 ms on regtest.
+- Of 19 failure modes, 17 passed empirical tests, one was bounded analytically and one remains a limitation.
 
 ## Abstract
 
@@ -31,20 +79,7 @@ Persistent identity (G1), scoped delegation (G2), peer trust (G3), discovery (G4
 
 With a mixed-method design: ATAM quality analysis plus a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes (17 pass empirically, one bounded analytically, one disclosed as an architectural limitation).
 
-## Cite this
+## Related Research
 
-```bibtex
-@inproceedings{larsen2026nostragent,
-  title     = {NostrAgent: A Decentralized Identity and Delegation Architecture for
-               Sovereign Agentic Systems},
-  author    = {Larsen, Oliver Aleksander and
-               Moghaddam, Mahyar T.},
-  booktitle = {AIPAA Special Session at AGENTICS / IJCCI},
-  year      = {2026},
-  publisher = {Springer},
-  eprint    = {2609.22944},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.SE},
-  note      = {Presented at AGENTICS 2026, to appear in the Springer proceedings}
-}
-```
+- [BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure](https://oalarsen.com/papers/bitsov/)
+- [The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment](https://oalarsen.com/papers/agentic-company-os/)

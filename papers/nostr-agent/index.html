@@ -3,30 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NostrAgent: Decentralized Identity and Delegation | AGENTICS 2026</title>
-    <meta name="description" content="AGENTICS 2026 (IJCCI) paper by Oliver Aleksander Larsen and Mahyar T. Moghaddam. NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).">
+    <title>NostrAgent: A Decentralized Identity and Delegatio... | Oliver Larsen</title>
+    <meta name="description" content="At AGENTICS 2026, NostrAgent combines identity, delegation and payments over Nostr. Median Lightning L402 settlement took 157 ms on regtest.">
     <link rel="canonical" href="https://oalarsen.com/papers/nostr-agent/">
 
     <!-- Highwire Press (Google Scholar) -->
     <meta name="citation_title" content="NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems">
     <meta name="citation_author" content="Larsen, Oliver Aleksander">
+    <meta name="citation_author_institution" content="University of Southern Denmark">
     <meta name="citation_author_orcid" content="https://orcid.org/0009-0003-6944-2560">
     <meta name="citation_author" content="Moghaddam, Mahyar T.">
+    <meta name="citation_author_institution" content="University of Southern Denmark">
     <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-5028-7546">
     <meta name="citation_publication_date" content="2026">
-    <meta name="citation_online_date" content="2026/9/19">
-    <meta name="citation_conference_title" content="AGENTICS 2026 (IJCCI), AIPAA special session, Full Paper">
+    <meta name="citation_online_date" content="2026/09/19">
+    <meta name="citation_conference_title" content="AGENTICS 2026 (IJCCI)">
     <meta name="citation_language" content="en">
     <meta name="citation_arxiv_id" content="2609.22944">
     <meta name="citation_pdf_url" content="https://oalarsen.com/papers/nostr-agent/paper.pdf">
-    <meta name="citation_publisher" content="Springer">
     <meta name="keywords" content="AI agents, trustworthy agents, decentralized identity, scoped delegation, multi-agent trust, Nostr, BIP340, L402">
     <meta name="citation_keywords" content="AI agents; trustworthy agents; decentralized identity; scoped delegation; multi-agent trust; Nostr; BIP340; L402">
     <meta name="citation_abstract_html_url" content="https://oalarsen.com/papers/nostr-agent/">
 
     <!-- Open Graph -->
     <meta property="og:title" content="NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems">
-    <meta property="og:description" content="NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).">
+    <meta property="og:description" content="At AGENTICS 2026, NostrAgent combines identity, delegation and payments over Nostr. Median Lightning L402 settlement took 157 ms on regtest.">
     <meta property="og:url" content="https://oalarsen.com/papers/nostr-agent/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Oliver Aleksander Larsen">
@@ -34,12 +35,12 @@
     <meta property="og:image:width" content="800">
     <meta property="og:image:height" content="800">
     <meta property="article:published_time" content="2026-09">
-    <meta property="article:modified_time" content="2026-12-01">
+    <meta property="article:modified_time" content="2026-12-19">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems">
-    <meta name="twitter:description" content="NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).">
+    <meta name="twitter:description" content="At AGENTICS 2026, NostrAgent combines identity, delegation and payments over Nostr. Median Lightning L402 settlement took 157 ms on regtest.">
     <meta name="twitter:site" content="@OLarsen02">
     <meta name="twitter:image" content="https://oalarsen.com/assets/img/prof_pic.jpg">
 
@@ -51,24 +52,26 @@
     <meta name="DC.type" content="Text">
     <meta name="DC.format" content="text/html">
     <meta name="DC.language" content="en">
-    <meta name="DC.publisher" content="Springer">
     <meta name="DC.description" content="Autonomous AI agents increasingly act across organizational boundaries on behalf of human operators: they invoke third-party services, delegate subtasks to other agents, and pay for metered resources. Deploying such agents safely requires five capabilities that today live in separate systems: persistent identity, scoped delegation, peer trust, discovery, and payment. Existing approaches root these in centralized authorities or cover only subsets, so authority, trust, and payment fracture exactly where autonomy needs continuity: when a key rotates or a delegation must be revoked. We present NostrAgent, a decentralized architecture that unifies all five over Nostr relays using three custom event kinds: Kind 38100 identity declarations authenticated by BIP340 Schnorr signatures with pre-rotation commitments, Kind 38101 scoped delegation chains whose every hop verifiably narrows granted capabilities, and Kind 38102 peer attestations forming a Sybil-deterrent trust graph, with Lightning HTTP 402 (L402) binding payment to agent identity. Identity remains operator-sovereign without any registration authority; relays are substitutable transport rather than a trust root; and every authorization decision is replayable offline from signed events. We evaluate a Python prototype with a mixed-method design: ATAM quality analysis with a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes. Results show sub-millisecond offline verification, linear delegation-chain scaling, and Lightning-settled L402 at 157 ms median on regtest. 17 of 19 failure modes pass empirically, one is bounded analytically, and one is disclosed as an architectural limitation. NostrAgent demonstrates an auditable prototype substrate for trustworthy agentic systems without centralized trust roots.">
+    <meta name="DC.identifier" content="https://arxiv.org/abs/2609.22944">
 
     <!-- JSON-LD: ScholarlyArticle -->
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
+  "@id": "https://oalarsen.com/papers/nostr-agent/#article",
   "name": "NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems",
   "headline": "NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems",
   "author": [
     {
       "@type": "Person",
       "name": "Oliver Aleksander Larsen",
-      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "@id": "https://oalarsen.com/#person",
+      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     },
@@ -78,34 +81,29 @@
       "sameAs": "https://orcid.org/0000-0001-5028-7546",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     }
   ],
   "datePublished": "2026-09",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-19",
   "abstract": "Autonomous AI agents increasingly act across organizational boundaries on behalf of human operators: they invoke third-party services, delegate subtasks to other agents, and pay for metered resources. Deploying such agents safely requires five capabilities that today live in separate systems: persistent identity, scoped delegation, peer trust, discovery, and payment. Existing approaches root these in centralized authorities or cover only subsets, so authority, trust, and payment fracture exactly where autonomy needs continuity: when a key rotates or a delegation must be revoked. We present NostrAgent, a decentralized architecture that unifies all five over Nostr relays using three custom event kinds: Kind 38100 identity declarations authenticated by BIP340 Schnorr signatures with pre-rotation commitments, Kind 38101 scoped delegation chains whose every hop verifiably narrows granted capabilities, and Kind 38102 peer attestations forming a Sybil-deterrent trust graph, with Lightning HTTP 402 (L402) binding payment to agent identity. Identity remains operator-sovereign without any registration authority; relays are substitutable transport rather than a trust root; and every authorization decision is replayable offline from signed events. We evaluate a Python prototype with a mixed-method design: ATAM quality analysis with a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes. Results show sub-millisecond offline verification, linear delegation-chain scaling, and Lightning-settled L402 at 157 ms median on regtest. 17 of 19 failure modes pass empirically, one is bounded analytically, and one is disclosed as an architectural limitation. NostrAgent demonstrates an auditable prototype substrate for trustworthy agentic systems without centralized trust roots.",
   "keywords": "AI agents, trustworthy agents, decentralized identity, scoped delegation, multi-agent trust, Nostr, BIP340, L402",
-  "isPartOf": [
-    {
-      "@type": "CreativeWork",
-      "name": "AGENTICS 2026 (IJCCI), AIPAA special session, Full Paper",
-      "location": {
-        "@type": "Place",
-        "name": "Angers, France",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Angers",
-          "addressCountry": "FR"
-        }
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "AGENTICS 2026 (IJCCI)",
+    "location": {
+      "@type": "Place",
+      "name": "Angers, France",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Angers",
+        "addressCountry": "FR"
       }
     }
-  ],
-  "url": "https://oalarsen.com/papers/nostr-agent/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Springer"
   },
+  "url": "https://oalarsen.com/papers/nostr-agent/",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://oalarsen.com/papers/nostr-agent/"
@@ -129,7 +127,37 @@
     "contentUrl": "https://oalarsen.com/papers/nostr-agent/paper.pdf",
     "encodingFormat": "application/pdf"
   },
-  "codeRepository": "https://github.com/Oliver1703dk/agentics2026-replication-package"
+  "subjectOf": {
+    "@type": "SoftwareSourceCode",
+    "name": "Code for NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems",
+    "codeRepository": "https://github.com/Oliver1703dk/agentics2026-replication-package",
+    "author": [
+      {
+        "@type": "Person",
+        "name": "Oliver Aleksander Larsen",
+        "@id": "https://oalarsen.com/#person",
+        "sameAs": "https://orcid.org/0009-0003-6944-2560",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "@id": "https://ror.org/03yrrjy16",
+          "name": "University of Southern Denmark"
+        }
+      },
+      {
+        "@type": "Person",
+        "name": "Mahyar T. Moghaddam",
+        "sameAs": "https://orcid.org/0000-0001-5028-7546",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "@id": "https://ror.org/03yrrjy16",
+          "name": "University of Southern Denmark"
+        }
+      }
+    ],
+    "about": {
+      "@id": "https://oalarsen.com/papers/nostr-agent/#article"
+    }
+  }
 }
     </script>
 
@@ -167,7 +195,7 @@
 }
     </script>
 
-    <!-- JSON-LD: Dataset (public code / replication package) -->
+    <!-- JSON-LD: Dataset (replication package) -->
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -181,17 +209,17 @@
   ],
   "sameAs": "https://doi.org/10.5281/zenodo.22744262",
   "license": [
-    "https://opensource.org/licenses/MIT",
-    "https://creativecommons.org/licenses/by/4.0/"
+    "https://opensource.org/licenses/MIT"
   ],
   "creator": [
     {
       "@type": "Person",
       "name": "Oliver Aleksander Larsen",
-      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "@id": "https://oalarsen.com/#person",
+      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     },
@@ -201,22 +229,27 @@
       "sameAs": "https://orcid.org/0000-0001-5028-7546",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     }
   ],
+  "isPartOf": {
+    "@type": "ScholarlyArticle",
+    "@id": "https://oalarsen.com/papers/nostr-agent/#article",
+    "name": "NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems",
+    "url": "https://oalarsen.com/papers/nostr-agent/"
+  },
   "citation": "https://oalarsen.com/papers/nostr-agent/",
   "isAccessibleForFree": true,
   "distribution": [
     {
       "@type": "DataDownload",
-      "contentUrl": "https://github.com/Oliver1703dk/agentics2026-replication-package/archive/refs/heads/main.zip",
-      "encodingFormat": "application/zip"
+      "contentUrl": "https://github.com/Oliver1703dk/agentics2026-replication-package"
     },
     {
       "@type": "DataDownload",
-      "contentUrl": "https://zenodo.org/records/22744483/files/Oliver1703dk/agentics2026-replication-package-v1.0.2.zip?download=1",
-      "encodingFormat": "application/zip"
+      "contentUrl": "https://doi.org/10.5281/zenodo.22744262"
     }
   ]
 }
@@ -243,7 +276,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems",
+      "name": "NostrAgent: A Decentralized Identity and Delegation Archi...",
       "item": "https://oalarsen.com/papers/nostr-agent/"
     }
   ]
@@ -276,7 +309,6 @@
     <link rel="stylesheet" crossorigin href="/assets/index-BrQHhk5d.css">
     <link rel="alternate" type="application/atom+xml" title="Oliver Larsen - Research Papers" href="https://oalarsen.com/feed.xml">
     <link rel="alternate" type="text/plain" href="https://oalarsen.com/llms.txt" title="LLM-readable content">
-    <link rel="describedby" href="https://oalarsen.com/llms.txt" type="text/markdown">
     <meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
     <link rel="alternate" type="text/markdown" href="https://oalarsen.com/papers/nostr-agent/index.md" title="Markdown">
@@ -293,19 +325,39 @@
     <article>
         <h1>NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems</h1>
         <div class="meta">
-            <p><strong>Authors:</strong> Oliver Aleksander Larsen, Mahyar T. Moghaddam</p>
-            <p><strong>Venue:</strong> AGENTICS 2026 (IJCCI), AIPAA special session, Full Paper</p>
-            <p><strong>Status:</strong> Presented as a Full Paper at the AIPAA special session of AGENTICS 2026, to appear in the Springer proceedings.</p>
-            
+            <p><strong>Authors:</strong> Oliver Aleksander Larsen (<a href="https://orcid.org/0009-0003-6944-2560">ORCID</a>), Mahyar T. Moghaddam (<a href="https://orcid.org/0000-0001-5028-7546">ORCID</a>)</p>
+            <p><strong>Venue:</strong> AGENTICS 2026 (IJCCI)</p>
+            <p><strong>Status:</strong> Presented at AGENTICS 2026 (IJCCI)</p>
         </div>
 
-        
+        <section>
+            <h2>Cite this</h2>
+            <p>Presented at AGENTICS 2026; Springer proceedings forthcoming; cite the arXiv preprint.</p>
+            <p><strong>arXiv:</strong> <a href="https://arxiv.org/abs/2609.22944">https://arxiv.org/abs/2609.22944</a></p>
+            <p><a href="https://oalarsen.com/papers/nostr-agent/citation.bib">BibTeX</a> · <a href="https://oalarsen.com/papers/nostr-agent/citation.csl.json">CSL-JSON</a> · <a href="https://oalarsen.com/papers/nostr-agent/citation.ris">RIS</a> · <a href="https://oalarsen.com/papers/nostr-agent/index.md">Markdown</a></p>
+            <pre><code>@misc{larsen2026nostragent,
+  title     = {NostrAgent: A Decentralized Identity and Delegation Architecture for
+               Sovereign Agentic Systems},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  year      = {2026},
+  eprint    = {2609.22944},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  url       = {https://arxiv.org/abs/2609.22944},
+  note      = {Presented at AGENTICS 2026 (IJCCI)}
+}</code></pre>
+        </section>
 
         <section>
             <h2>TL;DR</h2>
             <p>NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).</p>
         </section>
 
+        <section>
+            <h2>Key Findings &amp; Evaluation Scope</h2>
+            <ul><li>The Python prototype uses Nostr relays for identity, delegation, trust, discovery and payment coordination.</li><li>Offline verification took less than a millisecond. Median L402 settlement took 157 ms on regtest.</li><li>Of 19 failure modes, 17 passed empirical tests, one was bounded analytically and one remains a limitation.</li></ul>
+        </section>
         <section>
             <h2>Abstract</h2>
             <p>Autonomous AI agents increasingly act across organizational boundaries on behalf of human operators: they invoke third-party services, delegate subtasks to other agents, and pay for metered resources. Deploying such agents safely requires five capabilities that today live in separate systems: persistent identity, scoped delegation, peer trust, discovery, and payment. Existing approaches root these in centralized authorities or cover only subsets, so authority, trust, and payment fracture exactly where autonomy needs continuity: when a key rotates or a delegation must be revoked. We present NostrAgent, a decentralized architecture that unifies all five over Nostr relays using three custom event kinds: Kind 38100 identity declarations authenticated by BIP340 Schnorr signatures with pre-rotation commitments, Kind 38101 scoped delegation chains whose every hop verifiably narrows granted capabilities, and Kind 38102 peer attestations forming a Sybil-deterrent trust graph, with Lightning HTTP 402 (L402) binding payment to agent identity. Identity remains operator-sovereign without any registration authority; relays are substitutable transport rather than a trust root; and every authorization decision is replayable offline from signed events. We evaluate a Python prototype with a mixed-method design: ATAM quality analysis with a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes. Results show sub-millisecond offline verification, linear delegation-chain scaling, and Lightning-settled L402 at 157 ms median on regtest. 17 of 19 failure modes pass empirically, one is bounded analytically, and one is disclosed as an architectural limitation. NostrAgent demonstrates an auditable prototype substrate for trustworthy agentic systems without centralized trust roots.</p>
@@ -318,7 +370,7 @@
 
         <section>
             <h2>Resources</h2>
-            <p><strong>PDF (authors' accepted manuscript):</strong> <a href="https://oalarsen.com/papers/nostr-agent/paper.pdf">https://oalarsen.com/papers/nostr-agent/paper.pdf</a></p>
+            <p><strong>PDF:</strong> <a href="https://oalarsen.com/papers/nostr-agent/paper.pdf">https://oalarsen.com/papers/nostr-agent/paper.pdf</a></p>
             <p><strong>Markdown:</strong> <a href="https://oalarsen.com/papers/nostr-agent/index.md">https://oalarsen.com/papers/nostr-agent/index.md</a></p>
             <p><strong>arXiv:</strong> <a href="https://arxiv.org/abs/2609.22944">https://arxiv.org/abs/2609.22944</a></p>
             
@@ -327,7 +379,7 @@
             
             
             <p><strong>Code:</strong> <a href="https://github.com/Oliver1703dk/agentics2026-replication-package">https://github.com/Oliver1703dk/agentics2026-replication-package</a></p>
-            <p><strong>Zenodo:</strong> <a href="https://doi.org/10.5281/zenodo.22744262">https://doi.org/10.5281/zenodo.22744262</a></p>
+            <p><strong>Replication package DOI (not paper DOI):</strong> <a href="https://doi.org/10.5281/zenodo.22744262">https://doi.org/10.5281/zenodo.22744262</a></p>
         </section>
 
         <section>
@@ -350,26 +402,14 @@
         </section>
 
         <section>
-            <h2>BibTeX</h2>
-            <pre><code>@inproceedings{larsen2026nostragent,
-  title     = {NostrAgent: A Decentralized Identity and Delegation Architecture for
-               Sovereign Agentic Systems},
-  author    = {Larsen, Oliver Aleksander and
-               Moghaddam, Mahyar T.},
-  booktitle = {AIPAA Special Session at AGENTICS / IJCCI},
-  year      = {2026},
-  publisher = {Springer},
-  eprint    = {2609.22944},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.SE},
-  note      = {Presented at AGENTICS 2026, to appear in the Springer proceedings}
-}</code></pre>
+            <h2>Related Research</h2>
+            <ul><li><a href="/papers/bitsov/">BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure</a></li><li><a href="/papers/agentic-company-os/">The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment</a></li></ul>
         </section>
     </article>
     </div>
     
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-DHmQGqGv.js"></script>
+    <script type="module" crossorigin src="/assets/index-Brnx7tfE.js"></script>
     <script>
       if (document.getElementById('root')) {
         new MutationObserver(function(m, o) {

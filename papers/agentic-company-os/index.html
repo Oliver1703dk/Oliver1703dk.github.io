@@ -3,30 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Agentic Company OS: Substrate Inversion | AGENTICS 2026</title>
-    <meta name="description" content="AGENTICS 2026 (IJCCI) paper by Oliver Aleksander Larsen and Mahyar T. Moghaddam. Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today&#39;s option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.">
+    <title>The Agentic Company OS: Substrate Inversion for Su... | Oliver Larsen</title>
+    <meta name="description" content="An AGENTICS 2026 position paper proposes a shared context for enterprise AI agents, with a Sync Agent handling schema translation at the action boundary.">
     <link rel="canonical" href="https://oalarsen.com/papers/agentic-company-os/">
 
     <!-- Highwire Press (Google Scholar) -->
     <meta name="citation_title" content="The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment">
     <meta name="citation_author" content="Larsen, Oliver Aleksander">
+    <meta name="citation_author_institution" content="University of Southern Denmark">
     <meta name="citation_author_orcid" content="https://orcid.org/0009-0003-6944-2560">
     <meta name="citation_author" content="Moghaddam, Mahyar T.">
+    <meta name="citation_author_institution" content="University of Southern Denmark">
     <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-5028-7546">
     <meta name="citation_publication_date" content="2026">
-    <meta name="citation_online_date" content="2026/9/11">
-    <meta name="citation_conference_title" content="AGENTICS 2026 (IJCCI), Position-paper track">
+    <meta name="citation_online_date" content="2026/09/11">
+    <meta name="citation_conference_title" content="AGENTICS 2026 (IJCCI)">
     <meta name="citation_language" content="en">
     <meta name="citation_arxiv_id" content="2609.13334">
     <meta name="citation_pdf_url" content="https://oalarsen.com/papers/agentic-company-os/paper.pdf">
-    <meta name="citation_publisher" content="Springer">
     <meta name="keywords" content="software architecture, agentic AI, enterprise agents, cognitive substrate, multi-agent systems, governance, LLM">
     <meta name="citation_keywords" content="software architecture; agentic AI; enterprise agents; cognitive substrate; multi-agent systems; governance; LLM">
     <meta name="citation_abstract_html_url" content="https://oalarsen.com/papers/agentic-company-os/">
 
     <!-- Open Graph -->
     <meta property="og:title" content="The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment">
-    <meta property="og:description" content="Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today&#39;s option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.">
+    <meta property="og:description" content="An AGENTICS 2026 position paper proposes a shared context for enterprise AI agents, with a Sync Agent handling schema translation at the action boundary.">
     <meta property="og:url" content="https://oalarsen.com/papers/agentic-company-os/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Oliver Aleksander Larsen">
@@ -34,12 +35,12 @@
     <meta property="og:image:width" content="800">
     <meta property="og:image:height" content="800">
     <meta property="article:published_time" content="2026-09">
-    <meta property="article:modified_time" content="2026-12-01">
+    <meta property="article:modified_time" content="2026-12-19">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment">
-    <meta name="twitter:description" content="Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today&#39;s option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.">
+    <meta name="twitter:description" content="An AGENTICS 2026 position paper proposes a shared context for enterprise AI agents, with a Sync Agent handling schema translation at the action boundary.">
     <meta name="twitter:site" content="@OLarsen02">
     <meta name="twitter:image" content="https://oalarsen.com/assets/img/prof_pic.jpg">
 
@@ -51,24 +52,26 @@
     <meta name="DC.type" content="Text">
     <meta name="DC.format" content="text/html">
     <meta name="DC.language" content="en">
-    <meta name="DC.publisher" content="Springer">
     <meta name="DC.description" content="Enterprise AI agents often succeed in a demonstration and then stall once they must operate day after day. An industry report estimates that most pilots never reach production and that deployed systems rarely retain feedback or improve over time, while agent benchmarks show single-run successes masking unreliable repetition. We argue that these failure modes share a common architectural root: agents reason over data structured for human operators and traditional applications, not for the language models that power them. This position paper proposes that companies deploying agents in sustained operation should rebuild their cognitive substrate, the shared environment agents read as working context, around representations matched to that reasoning surface, isolating schema translation to the action boundary. Markdown is the instantiation available today, not a proven agent-native primitive. Two mechanisms ground the argument: context-bandwidth asymmetry, the gap between one-pass reading of connected prose and field-by-field typed access that strips relations; and cross-loop coupling, the claim that action, skill, and policy loops compound only if they share one substrate. A four-layer framework (Data, Knowledge, Intelligence, Governance) operationalizes the position, with a Sync Agent enforcing the action boundary and a per-skill trust gradient, making governance and auditability structural properties of the substrate. The position revives the shared-substrate tradition of classical multi-agent systems under LLM-era economics. We analyze the main objections and risks, including indirect prompt injection on the compile path, and outline a research agenda for evaluating substrates directly.">
+    <meta name="DC.identifier" content="https://arxiv.org/abs/2609.13334">
 
     <!-- JSON-LD: ScholarlyArticle -->
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
+  "@id": "https://oalarsen.com/papers/agentic-company-os/#article",
   "name": "The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment",
   "headline": "The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment",
   "author": [
     {
       "@type": "Person",
       "name": "Oliver Aleksander Larsen",
-      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "@id": "https://oalarsen.com/#person",
+      "sameAs": "https://orcid.org/0009-0003-6944-2560",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     },
@@ -78,34 +81,29 @@
       "sameAs": "https://orcid.org/0000-0001-5028-7546",
       "affiliation": {
         "@type": "CollegeOrUniversity",
+        "@id": "https://ror.org/03yrrjy16",
         "name": "University of Southern Denmark"
       }
     }
   ],
   "datePublished": "2026-09",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-19",
   "abstract": "Enterprise AI agents often succeed in a demonstration and then stall once they must operate day after day. An industry report estimates that most pilots never reach production and that deployed systems rarely retain feedback or improve over time, while agent benchmarks show single-run successes masking unreliable repetition. We argue that these failure modes share a common architectural root: agents reason over data structured for human operators and traditional applications, not for the language models that power them. This position paper proposes that companies deploying agents in sustained operation should rebuild their cognitive substrate, the shared environment agents read as working context, around representations matched to that reasoning surface, isolating schema translation to the action boundary. Markdown is the instantiation available today, not a proven agent-native primitive. Two mechanisms ground the argument: context-bandwidth asymmetry, the gap between one-pass reading of connected prose and field-by-field typed access that strips relations; and cross-loop coupling, the claim that action, skill, and policy loops compound only if they share one substrate. A four-layer framework (Data, Knowledge, Intelligence, Governance) operationalizes the position, with a Sync Agent enforcing the action boundary and a per-skill trust gradient, making governance and auditability structural properties of the substrate. The position revives the shared-substrate tradition of classical multi-agent systems under LLM-era economics. We analyze the main objections and risks, including indirect prompt injection on the compile path, and outline a research agenda for evaluating substrates directly.",
   "keywords": "software architecture, agentic AI, enterprise agents, cognitive substrate, multi-agent systems, governance, LLM",
-  "isPartOf": [
-    {
-      "@type": "CreativeWork",
-      "name": "AGENTICS 2026 (IJCCI), Position-paper track",
-      "location": {
-        "@type": "Place",
-        "name": "Angers, France",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Angers",
-          "addressCountry": "FR"
-        }
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "AGENTICS 2026 (IJCCI)",
+    "location": {
+      "@type": "Place",
+      "name": "Angers, France",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Angers",
+        "addressCountry": "FR"
       }
     }
-  ],
-  "url": "https://oalarsen.com/papers/agentic-company-os/",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Springer"
   },
+  "url": "https://oalarsen.com/papers/agentic-company-os/",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://oalarsen.com/papers/agentic-company-os/"
@@ -187,7 +185,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment",
+      "name": "The Agentic Company OS: Substrate Inversion for Sustained...",
       "item": "https://oalarsen.com/papers/agentic-company-os/"
     }
   ]
@@ -220,7 +218,6 @@
     <link rel="stylesheet" crossorigin href="/assets/index-BrQHhk5d.css">
     <link rel="alternate" type="application/atom+xml" title="Oliver Larsen - Research Papers" href="https://oalarsen.com/feed.xml">
     <link rel="alternate" type="text/plain" href="https://oalarsen.com/llms.txt" title="LLM-readable content">
-    <link rel="describedby" href="https://oalarsen.com/llms.txt" type="text/markdown">
     <meta name="theme-color" content="#0A0A0A" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)">
     <link rel="alternate" type="text/markdown" href="https://oalarsen.com/papers/agentic-company-os/index.md" title="Markdown">
@@ -237,19 +234,39 @@
     <article>
         <h1>The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment</h1>
         <div class="meta">
-            <p><strong>Authors:</strong> Oliver Aleksander Larsen, Mahyar T. Moghaddam</p>
-            <p><strong>Venue:</strong> AGENTICS 2026 (IJCCI), Position-paper track</p>
-            <p><strong>Status:</strong> Presented at AGENTICS 2026, to appear in the Springer proceedings.</p>
-            
+            <p><strong>Authors:</strong> Oliver Aleksander Larsen (<a href="https://orcid.org/0009-0003-6944-2560">ORCID</a>), Mahyar T. Moghaddam (<a href="https://orcid.org/0000-0001-5028-7546">ORCID</a>)</p>
+            <p><strong>Venue:</strong> AGENTICS 2026 (IJCCI)</p>
+            <p><strong>Status:</strong> Presented at AGENTICS 2026 (IJCCI)</p>
         </div>
 
-        
+        <section>
+            <h2>Cite this</h2>
+            <p>Presented at AGENTICS 2026; Springer proceedings forthcoming; cite the arXiv preprint.</p>
+            <p><strong>arXiv:</strong> <a href="https://arxiv.org/abs/2609.13334">https://arxiv.org/abs/2609.13334</a></p>
+            <p><a href="https://oalarsen.com/papers/agentic-company-os/citation.bib">BibTeX</a> · <a href="https://oalarsen.com/papers/agentic-company-os/citation.csl.json">CSL-JSON</a> · <a href="https://oalarsen.com/papers/agentic-company-os/citation.ris">RIS</a> · <a href="https://oalarsen.com/papers/agentic-company-os/index.md">Markdown</a></p>
+            <pre><code>@misc{larsen2026agenticos,
+  title     = {The Agentic Company OS: Substrate Inversion for
+               Sustained Enterprise Agent Deployment},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  year      = {2026},
+  eprint    = {2609.13334},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  url       = {https://arxiv.org/abs/2609.13334},
+  note      = {Presented at AGENTICS 2026 (IJCCI)}
+}</code></pre>
+        </section>
 
         <section>
             <h2>TL;DR</h2>
             <p>Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today&#39;s option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.</p>
         </section>
 
+        <section>
+            <h2>Key Findings &amp; Evaluation Scope</h2>
+            <ul><li>Agents read connected prose in a shared working environment.</li><li>The framework separates data, knowledge, intelligence and governance.</li><li>Markdown illustrates the proposal. Direct evaluation of alternative representations remains future work.</li></ul>
+        </section>
         <section>
             <h2>Abstract</h2>
             <p>Enterprise AI agents often succeed in a demonstration and then stall once they must operate day after day. An industry report estimates that most pilots never reach production and that deployed systems rarely retain feedback or improve over time, while agent benchmarks show single-run successes masking unreliable repetition. We argue that these failure modes share a common architectural root: agents reason over data structured for human operators and traditional applications, not for the language models that power them. This position paper proposes that companies deploying agents in sustained operation should rebuild their cognitive substrate, the shared environment agents read as working context, around representations matched to that reasoning surface, isolating schema translation to the action boundary. Markdown is the instantiation available today, not a proven agent-native primitive. Two mechanisms ground the argument: context-bandwidth asymmetry, the gap between one-pass reading of connected prose and field-by-field typed access that strips relations; and cross-loop coupling, the claim that action, skill, and policy loops compound only if they share one substrate. A four-layer framework (Data, Knowledge, Intelligence, Governance) operationalizes the position, with a Sync Agent enforcing the action boundary and a per-skill trust gradient, making governance and auditability structural properties of the substrate. The position revives the shared-substrate tradition of classical multi-agent systems under LLM-era economics. We analyze the main objections and risks, including indirect prompt injection on the compile path, and outline a research agenda for evaluating substrates directly.</p>
@@ -262,7 +279,7 @@
 
         <section>
             <h2>Resources</h2>
-            <p><strong>PDF (authors' accepted manuscript):</strong> <a href="https://oalarsen.com/papers/agentic-company-os/paper.pdf">https://oalarsen.com/papers/agentic-company-os/paper.pdf</a></p>
+            <p><strong>PDF:</strong> <a href="https://oalarsen.com/papers/agentic-company-os/paper.pdf">https://oalarsen.com/papers/agentic-company-os/paper.pdf</a></p>
             <p><strong>Markdown:</strong> <a href="https://oalarsen.com/papers/agentic-company-os/index.md">https://oalarsen.com/papers/agentic-company-os/index.md</a></p>
             <p><strong>arXiv:</strong> <a href="https://arxiv.org/abs/2609.13334">https://arxiv.org/abs/2609.13334</a></p>
             
@@ -294,26 +311,14 @@
         </section>
 
         <section>
-            <h2>BibTeX</h2>
-            <pre><code>@inproceedings{larsen2026agenticos,
-  title     = {The Agentic Company OS: Substrate Inversion for
-               Sustained Enterprise Agent Deployment},
-  author    = {Larsen, Oliver Aleksander and
-               Moghaddam, Mahyar T.},
-  booktitle = {AGENTICS Special Session at IJCCI},
-  year      = {2026},
-  publisher = {Springer},
-  eprint    = {2609.13334},
-  archiveprefix = {arXiv},
-  primaryclass  = {cs.SE},
-  note      = {Presented at AGENTICS 2026, to appear in the Springer proceedings}
-}</code></pre>
+            <h2>Related Research</h2>
+            <ul><li><a href="/papers/nostr-agent/">NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems</a></li><li><a href="/papers/agentic-ai-architecture/">Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories</a></li><li><a href="/papers/bitsov/">BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure</a></li></ul>
         </section>
     </article>
     </div>
     
     <div id="root"></div>
-    <script type="module" crossorigin src="/assets/index-DHmQGqGv.js"></script>
+    <script type="module" crossorigin src="/assets/index-Brnx7tfE.js"></script>
     <script>
       if (document.getElementById('root')) {
         new MutationObserver(function(m, o) {

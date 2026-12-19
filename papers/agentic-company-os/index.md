@@ -1,15 +1,63 @@
+---
+title: "The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment"
+authors: ["Oliver Aleksander Larsen","Mahyar T. Moghaddam"]
+venue: "AGENTICS 2026 (IJCCI)"
+year: 2026
+status: "Presented"
+doi: null
+arxiv: "2609.13334"
+canonical: "https://oalarsen.com/papers/agentic-company-os/"
+bibtex: "https://oalarsen.com/papers/agentic-company-os/citation.bib"
+csl_json: "https://oalarsen.com/papers/agentic-company-os/citation.csl.json"
+ris: "https://oalarsen.com/papers/agentic-company-os/citation.ris"
+keywords: ["software architecture","agentic AI","enterprise agents","cognitive substrate","multi-agent systems","governance","LLM"]
+orcids: [{"name":"Oliver Aleksander Larsen","orcid":"https://orcid.org/0009-0003-6944-2560"},{"name":"Mahyar T. Moghaddam","orcid":"https://orcid.org/0000-0001-5028-7546"}]
+---
+
 # The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment
 
 - Canonical: https://oalarsen.com/papers/agentic-company-os/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
-- Venue: AGENTICS 2026 (IJCCI), Position-paper track
-- Status: Presented at AGENTICS 2026, to appear in the Springer proceedings.
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
+- Venue: AGENTICS 2026 (IJCCI)
+- Status: Presented at AGENTICS 2026 (IJCCI)
 - arXiv: https://arxiv.org/abs/2609.13334
 - PDF: https://oalarsen.com/papers/agentic-company-os/paper.pdf
+
+## Cite this
+
+Presented at AGENTICS 2026; Springer proceedings forthcoming; cite the arXiv preprint.
+
+[BibTeX](https://oalarsen.com/papers/agentic-company-os/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/agentic-company-os/citation.csl.json) · [RIS](https://oalarsen.com/papers/agentic-company-os/citation.ris) · [Markdown](https://oalarsen.com/papers/agentic-company-os/index.md)
+
+```bibtex
+@misc{larsen2026agenticos,
+  title     = {The Agentic Company OS: Substrate Inversion for
+               Sustained Enterprise Agent Deployment},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  year      = {2026},
+  eprint    = {2609.13334},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  url       = {https://arxiv.org/abs/2609.13334},
+  note      = {Presented at AGENTICS 2026 (IJCCI)}
+}
+```
 
 ## TL;DR
 
 Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today's option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.
+
+## Keywords
+
+software architecture, agentic AI, enterprise agents, cognitive substrate, multi-agent systems, governance, LLM
+
+## Key Findings & Evaluation Scope
+
+- Agents read connected prose in a shared working environment.
+- The framework separates data, knowledge, intelligence and governance.
+- Markdown illustrates the proposal. Direct evaluation of alternative representations remains future work.
 
 ## Abstract
 
@@ -29,20 +77,8 @@ Companies deploying agents in sustained operation should rebuild their cognitive
 
 A four-layer framework (Data, Knowledge, Intelligence, Governance), with a Sync Agent enforcing the action boundary and a per-skill trust gradient, so governance and auditability become structural properties of the substrate.
 
-## Cite this
+## Related Research
 
-```bibtex
-@inproceedings{larsen2026agenticos,
-  title     = {The Agentic Company OS: Substrate Inversion for
-               Sustained Enterprise Agent Deployment},
-  author    = {Larsen, Oliver Aleksander and
-               Moghaddam, Mahyar T.},
-  booktitle = {AGENTICS Special Session at IJCCI},
-  year      = {2026},
-  publisher = {Springer},
-  eprint    = {2609.13334},
-  archiveprefix = {arXiv},
-  primaryclass  = {cs.SE},
-  note      = {Presented at AGENTICS 2026, to appear in the Springer proceedings}
-}
-```
+- [NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems](https://oalarsen.com/papers/nostr-agent/)
+- [Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories](https://oalarsen.com/papers/agentic-ai-architecture/)
+- [BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure](https://oalarsen.com/papers/bitsov/)

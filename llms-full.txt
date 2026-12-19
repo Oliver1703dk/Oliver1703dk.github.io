@@ -1,10 +1,10 @@
 # Oliver Aleksander Larsen - Software Architecture Researcher
 
-> Last updated: 2026-12-08
+> Last updated: 2026-12-19
 
 > Software architecture researcher at the University of Southern Denmark (SDU)
 > studying how architecture adapts when AI becomes both a design tool and a
-> design subject. Four papers published at IEEE ICSA 2026 (Amsterdam), one paper published at Euromicro SEAA 2026 (Krakow), one paper published at CASA (ECSA 2026, Bolzano), two papers presented at AGENTICS 2026 (IJCCI, Angers), to appear in the Springer proceedings, plus one paper on SSRN.
+> design subject. Four papers accepted at IEEE ICSA 2026 (Amsterdam), one paper accepted at Euromicro SEAA 2026 (Krakow), one paper accepted at CASA (ECSA 2026, Bolzano), two papers accepted at AGENTICS 2026 (IJCCI, Angers), plus one paper on SSRN.
 
 ## Site Navigation
 - Home: https://oalarsen.com/
@@ -45,279 +45,676 @@ A vision of a paradigm shift: if agentic coding tools make working software chea
 
 ## Papers
 
-### The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment
-- Page: https://oalarsen.com/papers/agentic-company-os/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
-- Venue: AGENTICS 2026 (IJCCI), Position-paper track
-- Status: Presented at AGENTICS 2026, to appear in the Springer proceedings.
-- Keywords: software architecture, agentic AI, enterprise agents, cognitive substrate, multi-agent systems, governance, LLM
-- Markdown: https://oalarsen.com/papers/agentic-company-os/index.md
-- PDF: https://oalarsen.com/papers/agentic-company-os/paper.pdf
+# The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment
+
+- Canonical: https://oalarsen.com/papers/agentic-company-os/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
+- Venue: AGENTICS 2026 (IJCCI)
+- Status: Presented at AGENTICS 2026 (IJCCI)
 - arXiv: https://arxiv.org/abs/2609.13334
+- PDF: https://oalarsen.com/papers/agentic-company-os/paper.pdf
 
-**TL;DR:** Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today's option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.
+## Cite this
 
-**Abstract:** Enterprise AI agents often succeed in a demonstration and then stall once they must operate day after day. An industry report estimates that most pilots never reach production and that deployed systems rarely retain feedback or improve over time, while agent benchmarks show single-run successes masking unreliable repetition. We argue that these failure modes share a common architectural root: agents reason over data structured for human operators and traditional applications, not for the language models that power them. This position paper proposes that companies deploying agents in sustained operation should rebuild their cognitive substrate, the shared environment agents read as working context, around representations matched to that reasoning surface, isolating schema translation to the action boundary. Markdown is the instantiation available today, not a proven agent-native primitive. Two mechanisms ground the argument: context-bandwidth asymmetry, the gap between one-pass reading of connected prose and field-by-field typed access that strips relations; and cross-loop coupling, the claim that action, skill, and policy loops compound only if they share one substrate. A four-layer framework (Data, Knowledge, Intelligence, Governance) operationalizes the position, with a Sync Agent enforcing the action boundary and a per-skill trust gradient, making governance and auditability structural properties of the substrate. The position revives the shared-substrate tradition of classical multi-agent systems under LLM-era economics. We analyze the main objections and risks, including indirect prompt injection on the compile path, and outline a research agenda for evaluating substrates directly.
+Presented at AGENTICS 2026; Springer proceedings forthcoming; cite the arXiv preprint.
 
-**FAQs:**
+[BibTeX](https://oalarsen.com/papers/agentic-company-os/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/agentic-company-os/citation.csl.json) · [RIS](https://oalarsen.com/papers/agentic-company-os/citation.ris) · [Markdown](https://oalarsen.com/papers/agentic-company-os/index.md)
 
-**Q: Why do enterprise agent pilots stall after demos?**
+```bibtex
+@misc{larsen2026agenticos,
+  title     = {The Agentic Company OS: Substrate Inversion for
+               Sustained Enterprise Agent Deployment},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  year      = {2026},
+  eprint    = {2609.13334},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  url       = {https://arxiv.org/abs/2609.13334},
+  note      = {Presented at AGENTICS 2026 (IJCCI)}
+}
+```
+
+## TL;DR
+
+Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today's option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.
+
+## Keywords
+
+software architecture, agentic AI, enterprise agents, cognitive substrate, multi-agent systems, governance, LLM
+
+## Key Findings & Evaluation Scope
+
+- Agents read connected prose in a shared working environment.
+- The framework separates data, knowledge, intelligence and governance.
+- Markdown illustrates the proposal. Direct evaluation of alternative representations remains future work.
+
+## Abstract
+
+Enterprise AI agents often succeed in a demonstration and then stall once they must operate day after day. An industry report estimates that most pilots never reach production and that deployed systems rarely retain feedback or improve over time, while agent benchmarks show single-run successes masking unreliable repetition. We argue that these failure modes share a common architectural root: agents reason over data structured for human operators and traditional applications, not for the language models that power them. This position paper proposes that companies deploying agents in sustained operation should rebuild their cognitive substrate, the shared environment agents read as working context, around representations matched to that reasoning surface, isolating schema translation to the action boundary. Markdown is the instantiation available today, not a proven agent-native primitive. Two mechanisms ground the argument: context-bandwidth asymmetry, the gap between one-pass reading of connected prose and field-by-field typed access that strips relations; and cross-loop coupling, the claim that action, skill, and policy loops compound only if they share one substrate. A four-layer framework (Data, Knowledge, Intelligence, Governance) operationalizes the position, with a Sync Agent enforcing the action boundary and a per-skill trust gradient, making governance and auditability structural properties of the substrate. The position revives the shared-substrate tradition of classical multi-agent systems under LLM-era economics. We analyze the main objections and risks, including indirect prompt injection on the compile path, and outline a research agenda for evaluating substrates directly.
+
+## FAQs
+
+### Why do enterprise agent pilots stall after demos?
+
 Agents reason over data structured for human operators and traditional applications, not for the language models that power them. Single-run benchmark successes can also mask unreliable repetition.
 
-**Q: What is substrate inversion?**
+### What is substrate inversion?
+
 Companies deploying agents in sustained operation should rebuild their cognitive substrate (the shared environment agents read as working context) around representations matched to LLM reasoning, isolating schema translation to the action boundary. Markdown is the instantiation available today, not a proven agent-native primitive.
 
-**Q: What framework does the paper propose?**
+### What framework does the paper propose?
+
 A four-layer framework (Data, Knowledge, Intelligence, Governance), with a Sync Agent enforcing the action boundary and a per-skill trust gradient, so governance and auditability become structural properties of the substrate.
 
+## Related Research
+
+- [NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems](https://oalarsen.com/papers/nostr-agent/)
+- [Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories](https://oalarsen.com/papers/agentic-ai-architecture/)
+- [BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure](https://oalarsen.com/papers/bitsov/)
+
 ---
 
-### NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems
-- Page: https://oalarsen.com/papers/nostr-agent/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
-- Venue: AGENTICS 2026 (IJCCI), AIPAA special session, Full Paper
-- Status: Presented as a Full Paper at the AIPAA special session of AGENTICS 2026, to appear in the Springer proceedings.
-- Keywords: AI agents, trustworthy agents, decentralized identity, scoped delegation, multi-agent trust, Nostr, BIP340, L402
-- Markdown: https://oalarsen.com/papers/nostr-agent/index.md
-- PDF: https://oalarsen.com/papers/nostr-agent/paper.pdf
+# NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems
+
+- Canonical: https://oalarsen.com/papers/nostr-agent/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
+- Venue: AGENTICS 2026 (IJCCI)
+- Status: Presented at AGENTICS 2026 (IJCCI)
 - arXiv: https://arxiv.org/abs/2609.22944
+- PDF: https://oalarsen.com/papers/nostr-agent/paper.pdf
 - Code: https://github.com/Oliver1703dk/agentics2026-replication-package
-- Zenodo: https://doi.org/10.5281/zenodo.22744262
+- Replication package DOI (not paper DOI): https://doi.org/10.5281/zenodo.22744262
 
-**TL;DR:** NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).
+## Cite this
 
-**Abstract:** Autonomous AI agents increasingly act across organizational boundaries on behalf of human operators: they invoke third-party services, delegate subtasks to other agents, and pay for metered resources. Deploying such agents safely requires five capabilities that today live in separate systems: persistent identity, scoped delegation, peer trust, discovery, and payment. Existing approaches root these in centralized authorities or cover only subsets, so authority, trust, and payment fracture exactly where autonomy needs continuity: when a key rotates or a delegation must be revoked. We present NostrAgent, a decentralized architecture that unifies all five over Nostr relays using three custom event kinds: Kind 38100 identity declarations authenticated by BIP340 Schnorr signatures with pre-rotation commitments, Kind 38101 scoped delegation chains whose every hop verifiably narrows granted capabilities, and Kind 38102 peer attestations forming a Sybil-deterrent trust graph, with Lightning HTTP 402 (L402) binding payment to agent identity. Identity remains operator-sovereign without any registration authority; relays are substitutable transport rather than a trust root; and every authorization decision is replayable offline from signed events. We evaluate a Python prototype with a mixed-method design: ATAM quality analysis with a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes. Results show sub-millisecond offline verification, linear delegation-chain scaling, and Lightning-settled L402 at 157 ms median on regtest. 17 of 19 failure modes pass empirically, one is bounded analytically, and one is disclosed as an architectural limitation. NostrAgent demonstrates an auditable prototype substrate for trustworthy agentic systems without centralized trust roots.
+Presented at AGENTICS 2026; Springer proceedings forthcoming; cite the arXiv preprint.
 
-**FAQs:**
+[BibTeX](https://oalarsen.com/papers/nostr-agent/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/nostr-agent/citation.csl.json) · [RIS](https://oalarsen.com/papers/nostr-agent/citation.ris) · [Markdown](https://oalarsen.com/papers/nostr-agent/index.md)
 
-**Q: What is NostrAgent?**
+```bibtex
+@misc{larsen2026nostragent,
+  title     = {NostrAgent: A Decentralized Identity and Delegation Architecture for
+               Sovereign Agentic Systems},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  year      = {2026},
+  eprint    = {2609.22944},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  url       = {https://arxiv.org/abs/2609.22944},
+  note      = {Presented at AGENTICS 2026 (IJCCI)}
+}
+```
+
+## TL;DR
+
+NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).
+
+## Keywords
+
+AI agents, trustworthy agents, decentralized identity, scoped delegation, multi-agent trust, Nostr, BIP340, L402
+
+## Key Findings & Evaluation Scope
+
+- The Python prototype uses Nostr relays for identity, delegation, trust, discovery and payment coordination.
+- Offline verification took less than a millisecond. Median L402 settlement took 157 ms on regtest.
+- Of 19 failure modes, 17 passed empirical tests, one was bounded analytically and one remains a limitation.
+
+## Abstract
+
+Autonomous AI agents increasingly act across organizational boundaries on behalf of human operators: they invoke third-party services, delegate subtasks to other agents, and pay for metered resources. Deploying such agents safely requires five capabilities that today live in separate systems: persistent identity, scoped delegation, peer trust, discovery, and payment. Existing approaches root these in centralized authorities or cover only subsets, so authority, trust, and payment fracture exactly where autonomy needs continuity: when a key rotates or a delegation must be revoked. We present NostrAgent, a decentralized architecture that unifies all five over Nostr relays using three custom event kinds: Kind 38100 identity declarations authenticated by BIP340 Schnorr signatures with pre-rotation commitments, Kind 38101 scoped delegation chains whose every hop verifiably narrows granted capabilities, and Kind 38102 peer attestations forming a Sybil-deterrent trust graph, with Lightning HTTP 402 (L402) binding payment to agent identity. Identity remains operator-sovereign without any registration authority; relays are substitutable transport rather than a trust root; and every authorization decision is replayable offline from signed events. We evaluate a Python prototype with a mixed-method design: ATAM quality analysis with a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes. Results show sub-millisecond offline verification, linear delegation-chain scaling, and Lightning-settled L402 at 157 ms median on regtest. 17 of 19 failure modes pass empirically, one is bounded analytically, and one is disclosed as an architectural limitation. NostrAgent demonstrates an auditable prototype substrate for trustworthy agentic systems without centralized trust roots.
+
+## FAQs
+
+### What is NostrAgent?
+
 NostrAgent is a decentralized architecture that gives autonomous AI agents persistent operator-sovereign identity, scoped delegation, peer trust, discovery, and payment by publishing signed Nostr events (Kinds 38100-38102) and binding Lightning HTTP 402 (L402) charges to agent identity, without a registration authority.
 
-**Q: Which five capabilities does NostrAgent unify (G1-G5)?**
+### Which five capabilities does NostrAgent unify (G1-G5)?
+
 Persistent identity (G1), scoped delegation (G2), peer trust (G3), discovery (G4), and payment (G5). Today these usually live in separate systems; NostrAgent keeps them continuous over Nostr relays with BIP340-authenticated events and L402.
 
-**Q: How was NostrAgent evaluated?**
+### How was NostrAgent evaluated?
+
 With a mixed-method design: ATAM quality analysis plus a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes (17 pass empirically, one bounded analytically, one disclosed as an architectural limitation).
+
+## Related Research
+
+- [BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure](https://oalarsen.com/papers/bitsov/)
+- [The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment](https://oalarsen.com/papers/agentic-company-os/)
 
 ---
 
-### Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods
-- Page: https://oalarsen.com/papers/persona-as-configuration/
-- Authors: Oliver Aleksander Larsen, Tiziano Santilli, Francesco Daghero, Mahyar T. Moghaddam
+# Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods
+
+- Canonical: https://oalarsen.com/papers/persona-as-configuration/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Tiziano Santilli, Francesco Daghero, Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2027
 - Venue: CASA 2026 Workshop at ECSA 2026
-- Status: Published in Springer LNCS vol. 16991 (Software Architecture. ECSA 2026 Tracks and Workshops), pages 115-131. Talk: 8 September 2026, 11:40, Bolzano.
-- Version of record: Software Architecture. ECSA 2026 Tracks and Workshops (Lecture Notes in Computer Science, vol. 16991), pp. 115-131, Springer, https://doi.org/10.1007/978-3-032-39143-8_12
-- Keywords: software architecture, generative AI, persona pattern, trust boundary, audit, cyber-physical systems, edge decision logs
-- Markdown: https://oalarsen.com/papers/persona-as-configuration/index.md
-- PDF: https://oalarsen.com/papers/persona-as-configuration/paper.pdf
+- Status: Published in Springer LNCS (Software Architecture. ECSA 2026 Tracks and Workshops), pages 115-131. Talk: 8 September 2026, 11:40, Bolzano.
 - arXiv: https://arxiv.org/abs/2607.17774
 - DOI: https://doi.org/10.1007/978-3-032-39143-8_12
 - Springer: https://link.springer.com/chapter/10.1007/978-3-032-39143-8_12
+- PDF: https://oalarsen.com/papers/persona-as-configuration/paper.pdf
 - Code: https://github.com/Oliver1703dk/generative-reporting-for-agricultural-floods
-- Cite as: Larsen, O. A., Santilli, T., Daghero, F., & Moghaddam, M. T. (2027). Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods. In Software Architecture. ECSA 2026 Tracks and Workshops (Lecture Notes in Computer Science, Vol. 16991, pp. 115-131). Springer. https://doi.org/10.1007/978-3-032-39143-8_12
 
-**TL;DR:** An architectural pattern that keeps LLM stakeholder reports out of the flood-detection control plane: the generative layer is read-only, and each stakeholder is a versioned prompt template. Expert review rated it favourably on ISO/IEC 25010, with strongest agreement on separation of concerns.
+## Cite this
 
-**Abstract:** Cyber-physical systems built on deterministic edge inference, such as on-vehicle flood detection for agricultural fields, produce structured decision logs that must be interpreted differently by heterogeneous stakeholders. Pairing such systems with large language models (LLMs) to generate stakeholder-specific reports introduces a tension: the generative layer is non-deterministic, while the edge plane must remain replayable and auditable. We propose an architectural pattern resting on two invariants: unidirectional consumption, in which the generative layer is a strict read-only consumer of the deterministic plane and never writes back, and persona-as-configuration, in which stakeholder adaptation is a versioned prompt-template artifact rather than runtime improvisation. We instantiate the pattern as a context-aware dashboard layer over the JSON decision logs of a previously published edge-based standing-water detection system, and analyse how the integration boundary admits standard generative-reliability mitigations as configuration- or middleware-level extension points. A structured expert review rated the pattern favourably across five ISO/IEC 25010-aligned quality dimensions, with strongest agreement on separation of concerns. End-user evaluation with agricultural stakeholders is planned for future work.
+Published online by Springer in 2026 as part of the LNCS 2027 proceedings volume; cite with the 2027 LNCS print year.
 
-**FAQs:**
+[BibTeX](https://oalarsen.com/papers/persona-as-configuration/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/persona-as-configuration/citation.csl.json) · [RIS](https://oalarsen.com/papers/persona-as-configuration/citation.ris) · [Markdown](https://oalarsen.com/papers/persona-as-configuration/index.md)
 
-**Q: What is persona-as-configuration?**
+Larsen, O. A., Santilli, T., Daghero, F., & Moghaddam, M. T. (2027). Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods. In ECSA 2026 (pp. 115-131). Springer. https://doi.org/10.1007/978-3-032-39143-8_12
+
+```bibtex
+@inproceedings{larsen2027persona,
+  title     = {Persona-as-Configuration: Generative Stakeholder
+               Reporting for Agricultural Floods},
+  author    = {Larsen, Oliver Aleksander and
+               Santilli, Tiziano and
+               Daghero, Francesco and
+               Moghaddam, Mahyar T.},
+  booktitle = {Software Architecture. ECSA 2026 Tracks and Workshops},
+  series    = {Lecture Notes in Computer Science},
+  pages     = {115--131},
+  volume    = {16991},
+  year      = {2027},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-032-39143-8_12},
+  isbn      = {978-3-032-39143-8},
+  eprint    = {2607.17774},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE}
+}
+```
+
+## TL;DR
+
+An architectural pattern that keeps LLM stakeholder reports out of the flood-detection control plane: the generative layer is read-only, and each stakeholder is a versioned prompt template. Expert review rated it favourably on ISO/IEC 25010, with strongest agreement on separation of concerns.
+
+## Keywords
+
+software architecture, generative AI, persona pattern, trust boundary, audit, cyber-physical systems, edge decision logs
+
+## Key Findings & Evaluation Scope
+
+- The dashboard reads decision logs without writing back to the flood detector.
+- Versioned prompt templates adapt reports for different stakeholders.
+- Experts reviewed five quality dimensions. Evaluation with agricultural stakeholders remains future work.
+
+## Abstract
+
+Cyber-physical systems built on deterministic edge inference, such as on-vehicle flood detection for agricultural fields, produce structured decision logs that must be interpreted differently by heterogeneous stakeholders. Pairing such systems with large language models (LLMs) to generate stakeholder-specific reports introduces a tension: the generative layer is non-deterministic, while the edge plane must remain replayable and auditable. We propose an architectural pattern resting on two invariants: unidirectional consumption, in which the generative layer is a strict read-only consumer of the deterministic plane and never writes back, and persona-as-configuration, in which stakeholder adaptation is a versioned prompt-template artifact rather than runtime improvisation. We instantiate the pattern as a context-aware dashboard layer over the JSON decision logs of a previously published edge-based standing-water detection system, and analyse how the integration boundary admits standard generative-reliability mitigations as configuration- or middleware-level extension points. A structured expert review rated the pattern favourably across five ISO/IEC 25010-aligned quality dimensions, with strongest agreement on separation of concerns. End-user evaluation with agricultural stakeholders is planned for future work.
+
+## FAQs
+
+### What is persona-as-configuration?
+
 Stakeholder adaptation is treated as a versioned prompt-template artifact rather than runtime improvisation. Each of six stakeholders (farmers, agronomists, farm managers, government agencies, insurers, decision-makers) maps to a first-class configuration element.
 
-**Q: How does the LLM stay out of the flood detection system?**
+### How does the LLM stay out of the flood detection system?
+
 Unidirectional consumption: the generative layer is a strict read-only consumer of the deterministic edge plane and never writes back, so LLM non-determinism cannot compromise replayability or audit.
 
-**Q: How was the pattern evaluated?**
+### How was the pattern evaluated?
+
 A structured expert review rated it favourably across five ISO/IEC 25010-aligned quality dimensions, with strongest agreement on separation of concerns. End-user evaluation with agricultural stakeholders is planned for future work.
+
+## Related Research
+
+- [Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus](https://oalarsen.com/papers/flood-detection/)
+- [RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems](https://oalarsen.com/papers/rad-ai/)
 
 ---
 
-### Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories
-- Page: https://oalarsen.com/papers/agentic-ai-architecture/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
-- Venue: Euromicro SEAA 2026, STREAM Track
-- Status: Published in Springer LNCS vol. 16864 (Software Engineering and Advanced Applications), pages 500-516. Presented at Euromicro SEAA 2026 STREAM, Krakow.
-- Version of record: Software Engineering and Advanced Applications (Lecture Notes in Computer Science, vol. 16864), pp. 500-516, Springer, https://doi.org/10.1007/978-3-032-36587-3_34
-- Keywords: agentic AI, vibe coding, AI coding tools, architectural smells, repository mining, causal inference, difference-in-differences, software architecture
-- Markdown: https://oalarsen.com/papers/agentic-ai-architecture/index.md
-- PDF: https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf
+# Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories
+
+- Canonical: https://oalarsen.com/papers/agentic-ai-architecture/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2027
+- Venue: Euromicro SEAA 2026
+- Status: Published in Springer LNCS (Software Engineering and Advanced Applications), pages 500-516. Presented at Euromicro SEAA 2026 STREAM, Krakow.
 - arXiv: https://arxiv.org/abs/2606.13298
 - DOI: https://doi.org/10.1007/978-3-032-36587-3_34
 - Springer: https://link.springer.com/chapter/10.1007/978-3-032-36587-3_34
+- PDF: https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf
 - Code: https://github.com/Oliver1703dk/seaa2026-replication-package
-- Zenodo: https://doi.org/10.5281/zenodo.20510047
-- Cite as: Larsen, O. A., & Moghaddam, M. T. (2027). Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories. In Software Engineering and Advanced Applications (Lecture Notes in Computer Science, Vol. 16864, pp. 500-516). Springer. https://doi.org/10.1007/978-3-032-36587-3_34
 
-**TL;DR:** A causal study of 151 Java repositories showing agentic AI adoption leaves architectural smell counts essentially unchanged while code grows 12.8%; the apparent 6.7% drop in smell density is a denominator effect, not an architectural improvement.
+## Cite this
 
-**Abstract:** AI coding tools are now used by a majority of developers, and agentic use of these tools has popularized the practice colloquially called "vibe coding". Yet causal evidence on their effect on software architecture is scarce. Prior causal work has measured code-level outcomes (complexity, static analysis warnings); whether such degradation propagates to architecture-level outcomes remains unknown. We mine 151 open-source Java repositories, 74 with detectable agentic AI adoption (identified via configuration files and Co-Authored-By commit trailers) and 77 propensity-matched controls, across a 13-month per-repository window yielding 1,811 monthly Arcan snapshots. We estimate the causal effect of adoption on architectural smell density (ASD) with a staggered difference-in-differences design and the Borusyak imputation estimator, applying a causal design recently used for code-level metrics to the architecture level. Total smell counts are essentially unchanged (+1.1%, p=0.82) while lines of code grow +12.8% (p=0.003); the resulting 6.7% ASD decline (p=0.004) is therefore a denominator effect rather than an architectural improvement. Per-type estimates and robustness checks (wild cluster bootstrap, Lee bounds, stale-observation sensitivity) corroborate the pattern; pre-trends are flat (Wald p=0.90), consistent with parallel trends. Density-normalized outcomes can mislead when treatment affects system size: raw counts and explicit decomposition are required for causal mining studies of AI tool adoption. The complete replication package, including the curated 151-repository monthly panel, is publicly available.
+Published online by Springer in 2026 as part of the LNCS 2027 proceedings volume; cite with the 2027 LNCS print year.
 
-**FAQs:**
+[BibTeX](https://oalarsen.com/papers/agentic-ai-architecture/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/agentic-ai-architecture/citation.csl.json) · [RIS](https://oalarsen.com/papers/agentic-ai-architecture/citation.ris) · [Markdown](https://oalarsen.com/papers/agentic-ai-architecture/index.md)
 
-**Q: Does AI-assisted coding degrade software architecture?**
+Larsen, O. A., & Moghaddam, M. T. (2027). Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories. In Euromicro SEAA 2026 (pp. 500-516). Springer. https://doi.org/10.1007/978-3-032-36587-3_34
+
+```bibtex
+@inproceedings{larsen2027mining,
+  title     = {Mining Architectural Quality Under Agentic AI
+               Adoption: A Causal Study of Java Repositories},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  booktitle = {Software Engineering and Advanced Applications},
+  series    = {Lecture Notes in Computer Science},
+  pages     = {500--516},
+  volume    = {16864},
+  year      = {2027},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-032-36587-3_34},
+  isbn      = {978-3-032-36587-3},
+  eprint    = {2606.13298},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE},
+  note      = {STREAM Track}
+}
+```
+
+## TL;DR
+
+A causal study of 151 Java repositories showing agentic AI adoption leaves architectural smell counts essentially unchanged while code grows 12.8%; the apparent 6.7% drop in smell density is a denominator effect, not an architectural improvement.
+
+## Keywords
+
+agentic AI, vibe coding, AI coding tools, architectural smells, repository mining, causal inference, difference-in-differences, software architecture
+
+## Key Findings & Evaluation Scope
+
+- The study compared 74 repositories with detectable agentic AI adoption against 77 matched controls.
+- The analysis used 1,811 monthly Arcan snapshots across 13 months per repository.
+- Smell counts changed by +1.1% while lines of code grew 12.8%. The 6.7% density decline reflects the larger denominator.
+
+## Abstract
+
+AI coding tools are now used by a majority of developers, and agentic use of these tools has popularized the practice colloquially called "vibe coding". Yet causal evidence on their effect on software architecture is scarce. Prior causal work has measured code-level outcomes (complexity, static analysis warnings); whether such degradation propagates to architecture-level outcomes remains unknown. We mine 151 open-source Java repositories, 74 with detectable agentic AI adoption (identified via configuration files and Co-Authored-By commit trailers) and 77 propensity-matched controls, across a 13-month per-repository window yielding 1,811 monthly Arcan snapshots. We estimate the causal effect of adoption on architectural smell density (ASD) with a staggered difference-in-differences design and the Borusyak imputation estimator, applying a causal design recently used for code-level metrics to the architecture level. Total smell counts are essentially unchanged (+1.1%, p=0.82) while lines of code grow +12.8% (p=0.003); the resulting 6.7% ASD decline (p=0.004) is therefore a denominator effect rather than an architectural improvement. Per-type estimates and robustness checks (wild cluster bootstrap, Lee bounds, stale-observation sensitivity) corroborate the pattern; pre-trends are flat (Wald p=0.90), consistent with parallel trends. Density-normalized outcomes can mislead when treatment affects system size: raw counts and explicit decomposition are required for causal mining studies of AI tool adoption. The complete replication package, including the curated 151-repository monthly panel, is publicly available.
+
+## FAQs
+
+### Does AI-assisted coding degrade software architecture?
+
 Across 151 open-source Java repositories, agentic AI adoption left total architectural smell counts essentially unchanged (+1.1%, p=0.82) while lines of code grew 12.8%. The study found no evidence of architecture-level degradation, but no genuine improvement either.
 
-**Q: Why does architectural smell density drop after AI adoption?**
+### Why does architectural smell density drop after AI adoption?
+
 The 6.7% decline in architectural smell density is a denominator effect: code grows faster than new smells appear. Density-normalized metrics can mislead when a treatment changes system size, so raw counts and explicit decomposition are required.
 
-**Q: How was the causal effect of AI adoption estimated?**
+### How was the causal effect of AI adoption estimated?
+
 With a staggered difference-in-differences design and the Borusyak imputation estimator over 1,811 monthly Arcan snapshots, comparing 74 repositories with detectable agentic AI adoption against 77 propensity-matched controls, with robustness checks including wild cluster bootstrap and Lee bounds.
+
+## Related Research
+
+- [The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment](https://oalarsen.com/papers/agentic-company-os/)
+- [RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems](https://oalarsen.com/papers/rad-ai/)
 
 ---
 
-### Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus
-- Page: https://oalarsen.com/papers/flood-detection/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
-- Venue: IEEE ICSA 2026, Software Architecture in Practice Track
+# Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus
+
+- Canonical: https://oalarsen.com/papers/flood-detection/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
+- Venue: IEEE ICSA 2026
 - Status: Published in the 2026 IEEE ICSA Companion (ICSA-C) proceedings on IEEE Xplore
-- Version of record: 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C), pp. 45-52, IEEE, https://doi.org/10.1109/icsa-c68850.2026.00016
-- Keywords: edge computing, FSM orchestration, model tiering, multi-model consensus, sensor fusion
-- Markdown: https://oalarsen.com/papers/flood-detection/index.md
-- PDF: https://oalarsen.com/papers/flood-detection/paper.pdf
 - arXiv: https://arxiv.org/abs/2604.03308
 - DOI: https://doi.org/10.1109/icsa-c68850.2026.00016
 - IEEE Xplore: https://ieeexplore.ieee.org/document/11641159
+- PDF: https://oalarsen.com/papers/flood-detection/paper.pdf
 - Code: https://github.com/Oliver1703dk/flood_detection_system
-- Cite as: Larsen, O. A., & Moghaddam, M. T. (2026). Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 45-52). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00016
 
-**TL;DR:** A deployed edge architecture for standing-water detection that uses an FSM to trade accuracy, latency, and energy across inference tiers, outperforming static baselines while using less energy than always-offload policies.
+## Cite this
 
-**Abstract:** Standing water in agricultural fields threatens vehicle mobility and crop health. This paper presents a deployed edge architecture for standing-water detection using Raspberry-Pi-class devices with optional Jetson acceleration. Camera input and environmental sensors (humidity, pressure, temperature) are combined in a finite-state machine (FSM) that acts as the architectural decision engine. The FSM-guided control plane selects between local and offloaded inference tiers, trading accuracy, latency, and energy under intermittent connectivity and motion-dependent compute budgets. A multi-model YOLO ensemble provides image scores, while diurnal-baseline sensor fusion adjusts caution using environmental anomalies. All decisions are logged per frame, enabling bit-identical hardware-in-the-loop replays. Across ten configurations and sensor variants on identical field sequences with frame-level ground truth, we show that the combination of adaptive tiering, multi-model consensus, and diurnal sensor fusion improves flood-detection performance over static local baselines, uses less energy than a naive always-heavy offload policy, and maintains bounded tail latency in a real agricultural setting.
+[BibTeX](https://oalarsen.com/papers/flood-detection/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/flood-detection/citation.csl.json) · [RIS](https://oalarsen.com/papers/flood-detection/citation.ris) · [Markdown](https://oalarsen.com/papers/flood-detection/index.md)
 
-**FAQs:**
+Larsen, O. A., & Moghaddam, M. T. (2026). Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 45-52). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00016
 
-**Q: What hardware does this system run on?**
+```bibtex
+@inproceedings{larsen2026flood,
+  title     = {Edge-Based Standing-Water Detection via
+               FSM-Guided Tiering and Multi-Model Consensus},
+  author    = {Larsen, Oliver Aleksander and Moghaddam, Mahyar T.},
+  booktitle = {2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)},
+  year      = {2026},
+  doi       = {10.1109/icsa-c68850.2026.00016},
+  publisher = {IEEE},
+  pages     = {45--52},
+  eprint    = {2604.03308},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.CV}
+}
+```
+
+## TL;DR
+
+A deployed edge architecture for standing-water detection that uses an FSM to trade accuracy, latency, and energy across inference tiers, outperforming static baselines while using less energy than always-offload policies.
+
+## Keywords
+
+edge computing, FSM orchestration, model tiering, multi-model consensus, sensor fusion
+
+## Key Findings & Evaluation Scope
+
+- A finite-state machine selects local or remote inference using camera and sensor data.
+- Ten configurations and sensor variants ran on identical field sequences with frame-level ground truth.
+- Adaptive tiering with model consensus and sensor fusion improved detection over static local baselines and used less energy than always offloading.
+
+## Abstract
+
+Standing water in agricultural fields threatens vehicle mobility and crop health. This paper presents a deployed edge architecture for standing-water detection using Raspberry-Pi-class devices with optional Jetson acceleration. Camera input and environmental sensors (humidity, pressure, temperature) are combined in a finite-state machine (FSM) that acts as the architectural decision engine. The FSM-guided control plane selects between local and offloaded inference tiers, trading accuracy, latency, and energy under intermittent connectivity and motion-dependent compute budgets. A multi-model YOLO ensemble provides image scores, while diurnal-baseline sensor fusion adjusts caution using environmental anomalies. All decisions are logged per frame, enabling bit-identical hardware-in-the-loop replays. Across ten configurations and sensor variants on identical field sequences with frame-level ground truth, we show that the combination of adaptive tiering, multi-model consensus, and diurnal sensor fusion improves flood-detection performance over static local baselines, uses less energy than a naive always-heavy offload policy, and maintains bounded tail latency in a real agricultural setting.
+
+## FAQs
+
+### What hardware does this system run on?
+
 The system runs on a Raspberry Pi for lightweight inference and offloads to a Jetson AGX Orin for heavier models, connected via MQTT.
 
-**Q: How does the FSM control model selection?**
+### How does the FSM control model selection?
+
 A finite-state machine monitors resource utilization and environmental signals to transition between inference tiers, ranging from a fast, low-power model to a full YOLO ensemble when conditions demand it.
 
-**Q: What accuracy does the system achieve?**
+### What accuracy does the system achieve?
+
 The multi-model consensus approach with diurnal sensor fusion achieves robust detection across varying lighting conditions, outperforming single-model baselines on our agricultural dataset.
+
+## Related Research
+
+- [Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods](https://oalarsen.com/papers/persona-as-configuration/)
+- [SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability](https://oalarsen.com/papers/sagai-mid/)
 
 ---
 
-### RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems
-- Page: https://oalarsen.com/papers/rad-ai/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+# RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems
+
+- Canonical: https://oalarsen.com/papers/rad-ai/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
 - Venue: ANGE 2026 Workshop at IEEE ICSA 2026
 - Status: Published in the 2026 IEEE ICSA Companion (ICSA-C) proceedings on IEEE Xplore
-- Version of record: 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C), pp. 229-236, IEEE, https://doi.org/10.1109/icsa-c68850.2026.00054
-- Keywords: software architecture, architecture documentation, AI-augmented systems, arc42, C4 model, EU AI Act, machine learning, architecture decision records, ecosystems
-- Markdown: https://oalarsen.com/papers/rad-ai/index.md
-- PDF: https://oalarsen.com/papers/rad-ai/paper.pdf
 - arXiv: https://arxiv.org/abs/2603.28735
 - DOI: https://doi.org/10.1109/icsa-c68850.2026.00054
 - IEEE Xplore: https://ieeexplore.ieee.org/document/11641201
+- PDF: https://oalarsen.com/papers/rad-ai/paper.pdf
 - Code: https://github.com/Oliver1703dk/RAD-AI
-- Cite as: Larsen, O. A., & Moghaddam, M. T. (2026). RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 229-236). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00054
 
-**TL;DR:** A backward-compatible extension of arc42 and C4 for AI-augmented ecosystems, increasing EU AI Act Annex IV documentation addressability from ~36% to ~93%, validated on Uber Michelangelo and Netflix Metaflow.
+## Cite this
 
-**Abstract:** AI-augmented ecosystems (interconnected systems where multiple AI components interact through shared data and infrastructure) are becoming the architectural norm for smart cities, autonomous fleets, and intelligent platforms. Yet the architecture documentation frameworks practitioners rely on, arc42 and the C4 model, were designed for deterministic software and cannot capture probabilistic behavior, data-dependent evolution, or dual ML/software lifecycles. This gap carries regulatory consequence: the EU AI Act (Regulation 2024/1689) mandates technical documentation through Annex IV that no existing framework provides structured support for, with enforcement for high-risk systems beginning August 2, 2026. We present RAD-AI, a backward-compatible extension framework that augments arc42 with eight AI-specific sections and C4 with three diagram extensions, complemented by a systematic EU AI Act Annex IV compliance mapping. A regulatory coverage assessment with six experienced software-architecture practitioners provides preliminary evidence that RAD-AI increases Annex IV addressability from approximately 36% to 93% (mean rating) and demonstrates substantial improvement over existing frameworks. Comparative analysis on two production AI platforms (Uber Michelangelo, Netflix Metaflow) captures eight additional AI-specific concerns missed by standard frameworks and demonstrates that documentation deficiencies are structural rather than domain-specific. An illustrative smart mobility ecosystem case study reveals ecosystem-level concerns, including cascading drift and differentiated compliance obligations, that are invisible under standard notation.
+[BibTeX](https://oalarsen.com/papers/rad-ai/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/rad-ai/citation.csl.json) · [RIS](https://oalarsen.com/papers/rad-ai/citation.ris) · [Markdown](https://oalarsen.com/papers/rad-ai/index.md)
 
-**FAQs:**
+Larsen, O. A., & Moghaddam, M. T. (2026). RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 229-236). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00054
 
-**Q: What is the best architecture documentation framework for AI systems?**
+```bibtex
+@inproceedings{larsen2026radai,
+  title     = {RAD-AI: Rethinking Architecture Documentation
+               for AI-Augmented Ecosystems},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  booktitle = {2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)},
+  year      = {2026},
+  doi       = {10.1109/icsa-c68850.2026.00054},
+  publisher = {IEEE},
+  pages     = {229--236},
+  eprint    = {2603.28735},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE}
+}
+```
+
+## TL;DR
+
+A backward-compatible extension of arc42 and C4 for AI-augmented ecosystems, increasing EU AI Act Annex IV documentation addressability from ~36% to ~93%, validated on Uber Michelangelo and Netflix Metaflow.
+
+## Keywords
+
+software architecture, architecture documentation, AI-augmented systems, arc42, C4 model, EU AI Act, machine learning, architecture decision records, ecosystems
+
+## Key Findings & Evaluation Scope
+
+- RAD-AI adds eight sections to arc42 and three diagram extensions to C4.
+- Six practitioners rated mean Annex IV addressability at approximately 93%, up from 36%. This preliminary assessment measures documentation coverage.
+- The comparison examined Uber Michelangelo and Netflix Metaflow.
+
+## Abstract
+
+AI-augmented ecosystems (interconnected systems where multiple AI components interact through shared data and infrastructure) are becoming the architectural norm for smart cities, autonomous fleets, and intelligent platforms. Yet the architecture documentation frameworks practitioners rely on, arc42 and the C4 model, were designed for deterministic software and cannot capture probabilistic behavior, data-dependent evolution, or dual ML/software lifecycles. This gap carries regulatory consequence: the EU AI Act (Regulation 2024/1689) mandates technical documentation through Annex IV that no existing framework provides structured support for, with enforcement for high-risk systems beginning August 2, 2026. We present RAD-AI, a backward-compatible extension framework that augments arc42 with eight AI-specific sections and C4 with three diagram extensions, complemented by a systematic EU AI Act Annex IV compliance mapping. A regulatory coverage assessment with six experienced software-architecture practitioners provides preliminary evidence that RAD-AI increases Annex IV addressability from approximately 36% to 93% (mean rating) and demonstrates substantial improvement over existing frameworks. Comparative analysis on two production AI platforms (Uber Michelangelo, Netflix Metaflow) captures eight additional AI-specific concerns missed by standard frameworks and demonstrates that documentation deficiencies are structural rather than domain-specific. An illustrative smart mobility ecosystem case study reveals ecosystem-level concerns, including cascading drift and differentiated compliance obligations, that are invisible under standard notation.
+
+## FAQs
+
+### What is the best architecture documentation framework for AI systems?
+
 RAD-AI extends arc42 and C4, two of the most widely adopted frameworks, with AI-specific sections and diagrams, making it backward-compatible with existing documentation practices.
 
-**Q: How does RAD-AI address EU AI Act compliance?**
+### How does RAD-AI address EU AI Act compliance?
+
 RAD-AI maps its documentation sections directly to EU AI Act Annex IV requirements, improving addressability from ~36% (vanilla arc42/C4) to ~93%.
 
-**Q: What case studies validate RAD-AI?**
+### What case studies validate RAD-AI?
+
 We evaluated RAD-AI on two production ML platforms: Uber Michelangelo and Netflix Metaflow, demonstrating practical applicability at scale.
+
+## Related Research
+
+- [SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability](https://oalarsen.com/papers/sagai-mid/)
+- [Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories](https://oalarsen.com/papers/agentic-ai-architecture/)
+- [Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods](https://oalarsen.com/papers/persona-as-configuration/)
 
 ---
 
-### BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure
-- Page: https://oalarsen.com/papers/bitsov/
-- Authors: Oliver Aleksander Larsen, Rasmus Thorsen Larsen, Mahyar T. Moghaddam
+# BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure
+
+- Canonical: https://oalarsen.com/papers/bitsov/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Rasmus Thorsen Larsen, Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
 - Venue: BlockArch 2026 Workshop at IEEE ICSA 2026
 - Status: Published in the 2026 IEEE ICSA Companion (ICSA-C) proceedings on IEEE Xplore
-- Version of record: 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C), pp. 273-276, IEEE, https://doi.org/10.1109/icsa-c68850.2026.00060
-- Keywords: blockchain architecture, Bitcoin, Lightning Network, layered settlement, sovereign infrastructure, payment-gated messaging, decentralized identity
-- Markdown: https://oalarsen.com/papers/bitsov/index.md
-- PDF: https://oalarsen.com/papers/bitsov/paper.pdf
 - arXiv: https://arxiv.org/abs/2603.28727
 - DOI: https://doi.org/10.1109/icsa-c68850.2026.00060
 - IEEE Xplore: https://ieeexplore.ieee.org/document/11641158
-- Cite as: Larsen, O. A., Larsen, R. T., & Moghaddam, M. T. (2026). BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 273-276). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00060
+- PDF: https://oalarsen.com/papers/bitsov/paper.pdf
 
-**TL;DR:** An eight-layer Bitcoin-native protocol stack for sovereign internet infrastructure, featuring payment-gated messaging, timechain-locked contracts, and a self-sustaining economic flywheel.
+## Cite this
 
-**Abstract:** Today's internet concentrates identity, payments, communication, and content hosting under a small number of corporate intermediaries, creating single points of failure, enabling censorship, and extracting economic rent from participants. We present BitSov, an architectural framework for sovereign internet infrastructure that composes existing decentralized technologies (Bitcoin, Lightning Network, decentralized storage, federated messaging, and mesh connectivity) into a unified, eight-layer protocol stack anchored to Bitcoin's base layer. The framework introduces three architectural patterns: (1) payment-gated messaging, where every transmitted message requires cryptographic proof of a Bitcoin payment, deterring spam through economic incentives rather than moderation; (2) timechain-locked contracts, which anchor subscriptions and licenses to Bitcoin block height (the timechain) rather than calendar dates; and (3) a self-sustaining economic flywheel that converts service revenue into infrastructure growth. A dual settlement model supports both on-chain transactions for permanence and auditability and Lightning micropayments for high-frequency messaging. As a position paper, we analyze the quality attributes, discuss open challenges, and propose a research agenda for empirical validation.
+[BibTeX](https://oalarsen.com/papers/bitsov/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/bitsov/citation.csl.json) · [RIS](https://oalarsen.com/papers/bitsov/citation.ris) · [Markdown](https://oalarsen.com/papers/bitsov/index.md)
 
-**FAQs:**
+Larsen, O. A., Larsen, R. T., & Moghaddam, M. T. (2026). BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 273-276). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00060
 
-**Q: What is Bitcoin-native sovereign infrastructure?**
+```bibtex
+@inproceedings{larsen2026bitsov,
+  title     = {BitSov: A Composable Bitcoin-Native Architecture
+               for Sovereign Internet Infrastructure},
+  author    = {Larsen, Oliver Aleksander and
+               Larsen, Rasmus Thorsen and
+               Moghaddam, Mahyar T.},
+  booktitle = {2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)},
+  year      = {2026},
+  doi       = {10.1109/icsa-c68850.2026.00060},
+  publisher = {IEEE},
+  pages     = {273--276},
+  eprint    = {2603.28727},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.CR}
+}
+```
+
+## TL;DR
+
+An eight-layer Bitcoin-native protocol stack for sovereign internet infrastructure, featuring payment-gated messaging, timechain-locked contracts, and a self-sustaining economic flywheel.
+
+## Keywords
+
+blockchain architecture, Bitcoin, Lightning Network, layered settlement, sovereign infrastructure, payment-gated messaging, decentralized identity
+
+## Key Findings & Evaluation Scope
+
+- BitSov combines Bitcoin and Lightning with decentralized storage, federated messaging and mesh connectivity.
+- The design uses Lightning micropayments for frequent messages and on-chain transactions for auditability.
+- The position paper outlines an agenda for empirical validation.
+
+## Abstract
+
+Today's internet concentrates identity, payments, communication, and content hosting under a small number of corporate intermediaries, creating single points of failure, enabling censorship, and extracting economic rent from participants. We present BitSov, an architectural framework for sovereign internet infrastructure that composes existing decentralized technologies (Bitcoin, Lightning Network, decentralized storage, federated messaging, and mesh connectivity) into a unified, eight-layer protocol stack anchored to Bitcoin's base layer. The framework introduces three architectural patterns: (1) payment-gated messaging, where every transmitted message requires cryptographic proof of a Bitcoin payment, deterring spam through economic incentives rather than moderation; (2) timechain-locked contracts, which anchor subscriptions and licenses to Bitcoin block height (the timechain) rather than calendar dates; and (3) a self-sustaining economic flywheel that converts service revenue into infrastructure growth. A dual settlement model supports both on-chain transactions for permanence and auditability and Lightning micropayments for high-frequency messaging. As a position paper, we analyze the quality attributes, discuss open challenges, and propose a research agenda for empirical validation.
+
+## FAQs
+
+### What is Bitcoin-native sovereign infrastructure?
+
 Infrastructure that uses Bitcoin's blockchain and Lightning Network as foundational layers, removing dependence on centralized DNS, CAs, and cloud providers.
 
-**Q: What are the three architectural patterns in BitSov?**
+### What are the three architectural patterns in BitSov?
+
 Payment-gated messaging (spam prevention via micropayments), timechain-locked contracts (time-bound agreements settled on-chain), and a self-sustaining economic flywheel (network effects that fund infrastructure).
+
+## Related Research
+
+- [NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems](https://oalarsen.com/papers/nostr-agent/)
+- [The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment](https://oalarsen.com/papers/agentic-company-os/)
 
 ---
 
-### SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability
-- Page: https://oalarsen.com/papers/sagai-mid/
-- Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+# SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability
+
+- Canonical: https://oalarsen.com/papers/sagai-mid/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Mahyar T. Moghaddam ([ORCID](https://orcid.org/0000-0001-5028-7546))
+- Year: 2026
 - Venue: SAGAI 2026 Workshop at IEEE ICSA 2026
 - Status: Published in the 2026 IEEE ICSA Companion (ICSA-C) proceedings on IEEE Xplore
-- Version of record: 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C), pp. 485-492, IEEE, https://doi.org/10.1109/icsa-c68850.2026.00090
-- Keywords: software architecture, interoperability, large language models, generative AI, middleware, schema matching, runtime adaptation
-- Markdown: https://oalarsen.com/papers/sagai-mid/index.md
-- PDF: https://oalarsen.com/papers/sagai-mid/paper.pdf
 - arXiv: https://arxiv.org/abs/2603.28731
 - DOI: https://doi.org/10.1109/icsa-c68850.2026.00090
 - IEEE Xplore: https://ieeexplore.ieee.org/document/11641235
+- PDF: https://oalarsen.com/papers/sagai-mid/paper.pdf
 - Code: https://github.com/Oliver1703dk/sagai-mid
-- Cite as: Larsen, O. A., & Moghaddam, M. T. (2026). SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 485-492). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00090
 
-**TL;DR:** A FastAPI middleware that uses LLMs to resolve schema mismatches at runtime, achieving 0.90 pass@1 across 10 interoperability scenarios, with CODEGEN outperforming DIRECT and the cheapest model being the most accurate.
+## Cite this
 
-**Abstract:** Modern distributed systems integrate heterogeneous services, REST APIs with different schema versions, GraphQL endpoints, and IoT devices with proprietary payloads that suffer from persistent schema mismatches. Traditional static adapters require manual coding for every schema pair and cannot handle novel combinations at runtime. We present SAGAI-MID, a FastAPI-based middleware that uses large language models (LLMs) to dynamically detect and resolve schema mismatches at runtime. The system employs a five-layer pipeline: hybrid detection (structural diff plus LLM semantic analysis), dual resolution strategies (per-request LLM transformation and LLM-generated reusable adapter code), and a three-tier safeguard stack (validation, ensemble voting, rule-based fallback). We frame the architecture through Bass et al.'s interoperability tactics, transforming them from design-time artifacts into runtime capabilities. We evaluate SAGAI-MID on 10 interoperability scenarios spanning REST version migration, IoT-to-analytics bridging, and GraphQL protocol conversion across six LLMs from two providers. The best-performing configuration achieves 0.90 pass@1 accuracy. The CODEGEN strategy consistently outperforms DIRECT (0.83 vs 0.77 mean pass@1), while cost varies by over 30x across models with no proportional accuracy gain; the most accurate model is also the cheapest. We discuss implications for software architects adopting LLMs as runtime architectural components.
+[BibTeX](https://oalarsen.com/papers/sagai-mid/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/sagai-mid/citation.csl.json) · [RIS](https://oalarsen.com/papers/sagai-mid/citation.ris) · [Markdown](https://oalarsen.com/papers/sagai-mid/index.md)
 
-**FAQs:**
+Larsen, O. A., & Moghaddam, M. T. (2026). SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability. In 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C) (pp. 485-492). IEEE. https://doi.org/10.1109/icsa-c68850.2026.00090
 
-**Q: How does SAGAI-MID resolve schema mismatches?**
-It uses a five-layer pipeline: schema extraction, hybrid mismatch detection, LLM-based resolution (via direct transformation or code generation), and a three-tier safeguard stack for validation.
+```bibtex
+@inproceedings{larsen2026sagaimid,
+  title     = {SAGAI-MID: A Generative AI-Driven Middleware
+               for Dynamic Runtime Interoperability},
+  author    = {Larsen, Oliver Aleksander and
+               Moghaddam, Mahyar T.},
+  booktitle = {2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)},
+  year      = {2026},
+  doi       = {10.1109/icsa-c68850.2026.00090},
+  publisher = {IEEE},
+  pages     = {485--492},
+  eprint    = {2603.28731},
+  archiveprefix = {arXiv},
+  primaryclass  = {cs.SE}
+}
+```
 
-**Q: What accuracy does SAGAI-MID achieve?**
-The best LLM configuration achieves 0.90 pass@1 accuracy across 10 diverse interoperability scenarios, with the CODEGEN strategy generally outperforming DIRECT transformation.
+## TL;DR
+
+At IEEE ICSA 2026, SAGAI-MID resolves schema mismatches at runtime. Across 10 scenarios, CODEGEN averaged 0.83 pass@1 versus 0.77 for DIRECT.
+
+## Keywords
+
+software architecture, interoperability, large language models, generative AI, middleware, schema matching, runtime adaptation
+
+## Key Findings & Evaluation Scope
+
+- The evaluation covered 10 scenarios across REST, IoT and GraphQL using six models from two providers.
+- The best configuration reached 0.90 pass@1. CODEGEN and DIRECT averaged 0.83 and 0.77 respectively.
+- Costs varied by over 30x across models. The cheapest model was also the most accurate.
+
+## Abstract
+
+Modern distributed systems integrate heterogeneous services, REST APIs with different schema versions, GraphQL endpoints, and IoT devices with proprietary payloads that suffer from persistent schema mismatches. Traditional static adapters require manual coding for every schema pair and cannot handle novel combinations at runtime. We present SAGAI-MID, a FastAPI-based middleware that uses large language models (LLMs) to dynamically detect and resolve schema mismatches at runtime. The system employs a five-layer pipeline: hybrid detection (structural diff plus LLM semantic analysis), dual resolution strategies (per-request LLM transformation and LLM-generated reusable adapter code), and a three-tier safeguard stack (validation, ensemble voting, rule-based fallback). We frame the architecture through Bass et al.'s interoperability tactics, transforming them from design-time artifacts into runtime capabilities. We evaluate SAGAI-MID on 10 interoperability scenarios spanning REST version migration, IoT-to-analytics bridging, and GraphQL protocol conversion across six LLMs from two providers. The best-performing configuration achieves 0.90 pass@1 accuracy. The CODEGEN strategy consistently outperforms DIRECT (0.83 vs 0.77 mean pass@1), while cost varies by over 30x across models with no proportional accuracy gain; the most accurate model is also the cheapest. We discuss implications for software architects adopting LLMs as runtime architectural components.
+
+## FAQs
+
+### How does SAGAI-MID resolve schema mismatches?
+
+SAGAI-MID uses schema extraction, hybrid mismatch detection, LLM-based resolution (via direct transformation or code generation), and a three-tier safeguard stack for validation.
+
+### What accuracy does SAGAI-MID achieve?
+
+The best LLM configuration achieves 0.90 pass@1 accuracy across 10 diverse interoperability scenarios. CODEGEN consistently outperforms DIRECT (0.83 vs 0.77 mean pass@1).
+
+## Related Research
+
+- [RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems](https://oalarsen.com/papers/rad-ai/)
+- [Hybrid Large-Language-Model Meal Recommender System for Athletes: A Short Communication](https://oalarsen.com/papers/meal-recommender/)
+- [Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus](https://oalarsen.com/papers/flood-detection/)
 
 ---
 
-### Hybrid Large-Language-Model Meal Recommender System for Athletes: A Short Communication
-- Page: https://oalarsen.com/papers/meal-recommender/
-- Authors: Oliver Aleksander Larsen, Vinay Chakravarthi Gogineni
+# Hybrid Large-Language-Model Meal Recommender System for Athletes: A Short Communication
+
+- Canonical: https://oalarsen.com/papers/meal-recommender/
+- Authors: Oliver Aleksander Larsen ([ORCID](https://orcid.org/0009-0003-6944-2560)), Vinay Chakravarthi Gogineni
+- Year: 2026
 - Venue: SSRN
-- Status: Published on SSRN
-- Keywords: LLM, LoRA, PEFT, meal recommendation, sports nutrition, Mistral-7B, in-context learning, recommender system
-- Markdown: https://oalarsen.com/papers/meal-recommender/index.md
+- Status: SSRN preprint
 - DOI: https://doi.org/10.2139/ssrn.6233133
 - SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6233133
-- ResearchGate: https://www.researchgate.net/publication/400770955
-- Cite as: Larsen, O. A., & Gogineni, V. C. (2026). Hybrid Large-Language-Model Meal Recommender System for Athletes: A Short Communication [Preprint]. SSRN. https://doi.org/10.2139/ssrn.6233133
+- SSRN identifier: 6233133
 
-**TL;DR:** A hybrid LLM recommender for CarboPlanner that combines in-context learning with LoRA fine-tuned Mistral-7B, achieving 46.7% accuracy and 100% format adherence, outperforming ICL-only and random baselines.
+## Cite this
 
-**Abstract:** Athletes often struggle with static, rule-based meal plans that fail to adapt to evolving personal preferences and feedback, leading to reduced adherence and suboptimal nutrition for performance. This short communication introduces a hybrid large-language-model (LLM)-driven recommender system to personalize meal recommendations within CarboPlanner, a sports nutrition platform. The system combines in-context learning (ICL) for short-term adaptation via dynamic prompts incorporating user profiles, recent feedback, and meal candidates, with parameter-efficient fine-tuning (PEFT) using low-rank adaptation (LoRA) on the Mistral-7B-Instruct model for long-term, system-wide learning from accumulated feedback. Implemented as a modular Flask API integrated seamlessly into CarboPlanner's existing infrastructure (Flutter app, NestJS backend, and MongoDB database), the system processes athlete feedback through dual loops: immediate ICL updates and periodic PEFT retraining. Evaluation on 1000 test prompts from a held-out dataset demonstrated superior performance over baselines. The hybrid model achieved 46.7% prediction accuracy and 100% format adherence, outperforming the non-fine-tuned ICL-only model (41.5% accuracy, 39.7% format adherence) and random selection (20% accuracy, 100% format adherence).
+[BibTeX](https://oalarsen.com/papers/meal-recommender/citation.bib) · [CSL-JSON](https://oalarsen.com/papers/meal-recommender/citation.csl.json) · [RIS](https://oalarsen.com/papers/meal-recommender/citation.ris) · [Markdown](https://oalarsen.com/papers/meal-recommender/index.md)
 
-**FAQs:**
+Larsen, O. A., & Gogineni, V. C. (2026). Hybrid Large-Language-Model Meal Recommender System for Athletes: A Short Communication [Preprint]. SSRN. https://doi.org/10.2139/ssrn.6233133
 
-**Q: What model does the meal recommender use?**
+```bibtex
+@misc{larsen2026mealrec,
+  title     = {Hybrid Large-Language-Model Meal Recommender
+               System for Athletes: A Short Communication},
+  author    = {Larsen, Oliver Aleksander and
+               Gogineni, Vinay Chakravarthi},
+  year      = {2026},
+  howpublished = {SSRN},
+  doi       = {10.2139/ssrn.6233133}
+}
+```
+
+## TL;DR
+
+A hybrid LLM recommender for CarboPlanner that combines in-context learning with LoRA fine-tuned Mistral-7B, achieving 46.7% accuracy and 100% format adherence, outperforming ICL-only and random baselines.
+
+## Keywords
+
+LLM, LoRA, PEFT, meal recommendation, sports nutrition, Mistral-7B, in-context learning, recommender system
+
+## Key Findings & Evaluation Scope
+
+- The system combines in-context learning with LoRA fine-tuning of Mistral-7B-Instruct.
+- On 1000 held-out prompts, the hybrid model reached 46.7% accuracy versus 41.5% for in-context learning alone and 20% for random selection.
+- Format adherence reached 100% for both the hybrid model and random selection, compared with 39.7% for in-context learning alone.
+
+## Abstract
+
+Athletes often struggle with static, rule-based meal plans that fail to adapt to evolving personal preferences and feedback, leading to reduced adherence and suboptimal nutrition for performance. This short communication introduces a hybrid large-language-model (LLM)-driven recommender system to personalize meal recommendations within CarboPlanner, a sports nutrition platform. The system combines in-context learning (ICL) for short-term adaptation via dynamic prompts incorporating user profiles, recent feedback, and meal candidates, with parameter-efficient fine-tuning (PEFT) using low-rank adaptation (LoRA) on the Mistral-7B-Instruct model for long-term, system-wide learning from accumulated feedback. Implemented as a modular Flask API integrated seamlessly into CarboPlanner's existing infrastructure (Flutter app, NestJS backend, and MongoDB database), the system processes athlete feedback through dual loops: immediate ICL updates and periodic PEFT retraining. Evaluation on 1000 test prompts from a held-out dataset demonstrated superior performance over baselines. The hybrid model achieved 46.7% prediction accuracy and 100% format adherence, outperforming the non-fine-tuned ICL-only model (41.5% accuracy, 39.7% format adherence) and random selection (20% accuracy, 100% format adherence).
+
+## FAQs
+
+### What model does the meal recommender use?
+
 The system uses Mistral-7B-Instruct fine-tuned with LoRA/PEFT (Parameter-Efficient Fine-Tuning), enabling dietary-aware meal generation without full model retraining.
 
-**Q: How accurate is the meal recommender?**
+### How accurate is the meal recommender?
+
 The hybrid model achieves 46.7% prediction accuracy and 100% format adherence on 1000 test prompts, outperforming ICL-only (41.5% accuracy, 39.7% format adherence) and random selection (20% accuracy).
 
-**Q: Is this related to CarboPlanner?**
-This research extends the BSc thesis work at SDU on personalized nutrition for athletes, which informed the development of the CarboPlanner startup.
+### Is this related to CarboPlanner?
+
+This research extends the BSc thesis work at SDU, integrating a hybrid LLM recommender into CarboPlanner's existing sports nutrition platform.
+
+## Related Research
+
+- [SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability](https://oalarsen.com/papers/sagai-mid/)
+- [Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods](https://oalarsen.com/papers/persona-as-configuration/)
+
 
 ## Projects
 
 ### CarboPlanner
-Sports nutrition startup. Co-founded and helped raise 1,090,000 DKK. Built a full-stack platform with React, Flutter, NestJS, and MongoDB for personalized macro tracking and meal planning.
+Sports nutrition startup. Co-founded and raised 1,090,000 DKK. Built a full-stack platform with React, Flutter, NestJS, and MongoDB for personalized macro tracking and meal planning.
 Tags: React, Flutter, NestJS, MongoDB, Startup
 Status: Completed
 
@@ -339,32 +736,32 @@ Status: Completed
 ## Curriculum Vitae
 
 ### Education
-- **MSc Software Engineering** (08/2025 - 06/2027 (expected)): University of Southern Denmark (SDU)
-- **BSc Engineering, Software Engineering** (09/2022 - 06/2025): University of Southern Denmark (SDU) · Grade: ~9.5/12 (A) · Thesis: 12/12 (A+)
-- **High School Diploma** (08/2018 - 06/2021): Slagelse Gymnasium · Math / Physics / Chemistry
+- **MSc Software Engineering** (2025 - present): University of Southern Denmark (SDU)
+- **BSc Software Engineering** (2022 - 2025): University of Southern Denmark (SDU) · Grade: ~9.5/12 (A) · Thesis: 12/12 (A+)
+- **High School Diploma** (2018 - 2021): Slagelse Gymnasium · Math / Physics / Chemistry
 
 ### Research
-- **Presented at AGENTICS 2026 (IJCCI, Angers), to appear in the Springer proceedings** (2026): The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment
-- **Presented at AIPAA@AGENTICS 2026 (IJCCI, Angers), to appear in the Springer proceedings** (2026): NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems
-- **Paper published at CASA 2026 (ECSA 2026, Bolzano)** (2026): Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods
-- **Paper published at Euromicro SEAA 2026 (STREAM Track)** (2026): Mining Architectural Quality Under Agentic AI Adoption: causal study of 151 Java repositories
-- **4 papers published at IEEE ICSA 2026** (2026): Edge AI, AI governance (EU AI Act), blockchain architecture, LLM middleware
+- **Paper accepted at AGENTICS 2026 (IJCCI, Angers)** (2026): The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment
+- **Paper accepted at AIPAA@AGENTICS 2026 (IJCCI, Angers)** (2026): NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems
+- **Paper accepted at CASA 2026 (ECSA 2026, Bolzano)** (2026): Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods
+- **Paper accepted at Euromicro SEAA 2026 (STREAM Track)** (2026): Mining Architectural Quality Under Agentic AI Adoption: causal study of 151 Java repositories
+- **4 papers accepted at IEEE ICSA 2026** (2026): Edge AI, AI governance (EU AI Act), blockchain architecture, LLM middleware
 - **Hybrid LLM Meal Recommender, SSRN** (2025 - 2026): Personalized meal planning with LoRA/PEFT fine-tuned Mistral-7B · BSc thesis extended
 
 ### Experience
-- **Former Co-founder & Software Engineer, CarboPlanner** (10/2024 - 2026): Sports nutrition startup · Helped raise 1,090,000 DKK
-- **Software Architecture Researcher · Research Assistant, SDU** (10/2024 - present): Supervised by Mahyar T. Moghaddam · Edge computing, AI governance
-- **Teaching Assistant** (09/2023 - present): Object-Oriented Programming, Data Management, Computer Systems, Software Engineering · 500+ students
+- **Former Co-founder & CTO, CarboPlanner** (2023 - 2026): Sports nutrition startup · Raised 1,090,000 DKK
+- **Student Researcher, SDU** (2024 - present): Supervised by Mahyar T. Moghaddam · Edge computing, AI governance
+- **Teaching Assistant** (2023 - present): Data Management, Computer Systems · 500+ students
 
 ### Achievements
-- **Ironman Copenhagen 140.6** (08/2025): 3.8km swim · 180km bike · 42.2km run
-- **Soldier, The Royal Life Guards** (08/2021 - 03/2022): Military service: 4 months conscription + 4 months guard duty for the Royal Danish Family
-- **Coach Training, Stammer Program** (2020 - present): International mentoring program supporting people with speech disabilities
+- **Ironman Copenhagen 140.6** (Aug 2025): 3.8km swim · 180km bike · 42.2km run
+- **Royal Life Guards** (2021 - 2022): 8 months military service, Danish Army
+- **Stuttering Mentoring Coach** (2020 - present): International program for speech therapy mentoring
 
 ## Frequently Asked Questions
 
 **Q: Who is Oliver Larsen?**
-Oliver Aleksander Larsen is a software architecture researcher at the University of Southern Denmark. He has 4 papers published at IEEE ICSA 2026, 1 paper published at Euromicro SEAA 2026, 1 paper published at CASA (ECSA 2026), 2 papers presented at AGENTICS 2026 (IJCCI), to appear in the Springer proceedings, and co-founded CarboPlanner, a sports nutrition startup.
+Oliver Aleksander Larsen is a software architecture researcher at the University of Southern Denmark. He has 4 papers accepted at IEEE ICSA 2026, 1 paper accepted at Euromicro SEAA 2026, 1 paper accepted at CASA (ECSA 2026), 2 papers accepted at AGENTICS 2026 (IJCCI), and co-founded CarboPlanner, a sports nutrition startup.
 
 **Q: What does Oliver Larsen research?**
 His research focuses on how software architecture adapts when AI becomes both a design tool and a design subject, covering edge computing, generative stakeholder reporting, AI governance, blockchain architecture, LLM middleware, enterprise agent substrates, decentralized agent identity, and empirical studies of AI-assisted development.
@@ -373,7 +770,7 @@ His research focuses on how software architecture adapts when AI becomes both a 
 He is pursuing an MSc in Software Engineering at the University of Southern Denmark (SDU), supervised by Mahyar T. Moghaddam.
 
 **Q: How many papers has Oliver Larsen published?**
-He has 4 papers published at IEEE ICSA 2026 (Amsterdam, June 22-26, 2026), 1 paper published at Euromicro SEAA 2026 (Krakow, September 2-4, 2026), 1 paper published at CASA (ECSA 2026, Bolzano, September 7-11, 2026), 2 papers presented at AGENTICS 2026 (IJCCI, Angers, October 28-30, 2026), to appear in the Springer proceedings, and 1 paper on SSRN.
+He has 4 papers accepted at IEEE ICSA 2026 (Amsterdam, June 22-26, 2026), 1 paper accepted at Euromicro SEAA 2026 (Krakow, September 2-4, 2026), 1 paper accepted at CASA (ECSA 2026, Bolzano, September 7-11, 2026), 2 papers accepted at AGENTICS 2026 (IJCCI, Angers, October 28-30, 2026), and 1 paper on SSRN.
 
 ## Links
 - Home: https://oalarsen.com/

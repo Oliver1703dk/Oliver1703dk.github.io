@@ -2,7 +2,7 @@
 
 > Software architecture researcher at the University of Southern Denmark (SDU).
 > 4 papers at IEEE ICSA 2026, 1 paper at Euromicro SEAA 2026, 1 paper at CASA (ECSA 2026), 2 papers at AGENTICS 2026 (IJCCI), 1 paper on SSRN.
-> Last updated: 2026-12-08
+> Last updated: 2026-12-19
 
 ## Pages
 - [Home](https://oalarsen.com/): Personal homepage with bio, news, and selected publications
@@ -17,53 +17,120 @@
 - [Full Content](https://oalarsen.com/llms-full.txt): Complete site content for AI systems
 
 ## Papers
+- [All BibTeX entries](https://oalarsen.com/papers/all.bib)
+- [Paper catalog](https://oalarsen.com/papers/index.json)
+
+Cite the arXiv preprints for AGENTICS while proceedings are forthcoming. Use the 2027 print year for the LNCS chapters published online in 2026.
+
 - [The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment](https://oalarsen.com/papers/agentic-company-os/): Position paper arguing that sustained enterprise agent deployment fails when agents read human-shaped data; rebuild the cognitive substrate for LLM reasoning (Markdown as today's option), with context-bandwidth asymmetry, cross-loop coupling, and a four-layer Data/Knowledge/Intelligence/Governance framework.
+  - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+  - Venue: AGENTICS 2026 (IJCCI)
+  - Year: 2026
+  - Status: Presented
+  - BibTeX: https://oalarsen.com/papers/agentic-company-os/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/agentic-company-os/citation.csl.json
+  - RIS: https://oalarsen.com/papers/agentic-company-os/citation.ris
   - Markdown: https://oalarsen.com/papers/agentic-company-os/index.md
   - PDF: https://oalarsen.com/papers/agentic-company-os/paper.pdf
   - arXiv: https://arxiv.org/abs/2609.13334
 - [NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems](https://oalarsen.com/papers/nostr-agent/): NostrAgent unifies operator-sovereign identity, scoped delegation, peer trust, discovery, and Lightning L402 payment over Nostr relays, evaluated with a mixed-method design (ATAM/Delphi, STRIDE, benchmarks, and failure-mode analysis).
+  - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+  - Venue: AGENTICS 2026 (IJCCI)
+  - Year: 2026
+  - Status: Presented
+  - BibTeX: https://oalarsen.com/papers/nostr-agent/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/nostr-agent/citation.csl.json
+  - RIS: https://oalarsen.com/papers/nostr-agent/citation.ris
   - Markdown: https://oalarsen.com/papers/nostr-agent/index.md
   - PDF: https://oalarsen.com/papers/nostr-agent/paper.pdf
   - arXiv: https://arxiv.org/abs/2609.22944
   - Code: https://github.com/Oliver1703dk/agentics2026-replication-package
-  - Zenodo: https://doi.org/10.5281/zenodo.22744262
+  - Replication package DOI (not paper DOI): https://doi.org/10.5281/zenodo.22744262
 - [Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods](https://oalarsen.com/papers/persona-as-configuration/): An architectural pattern that keeps LLM stakeholder reports out of the flood-detection control plane: the generative layer is read-only, and each stakeholder is a versioned prompt template. Expert review rated it favourably on ISO/IEC 25010, with strongest agreement on separation of concerns.
+  - Authors: Oliver Aleksander Larsen, Tiziano Santilli, Francesco Daghero, Mahyar T. Moghaddam
+  - Venue: CASA 2026 Workshop at ECSA 2026
+  - Year: 2027
+  - Status: Published
+  - BibTeX: https://oalarsen.com/papers/persona-as-configuration/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/persona-as-configuration/citation.csl.json
+  - RIS: https://oalarsen.com/papers/persona-as-configuration/citation.ris
   - Markdown: https://oalarsen.com/papers/persona-as-configuration/index.md
   - PDF: https://oalarsen.com/papers/persona-as-configuration/paper.pdf
   - arXiv: https://arxiv.org/abs/2607.17774
   - DOI: https://doi.org/10.1007/978-3-032-39143-8_12
   - Code: https://github.com/Oliver1703dk/generative-reporting-for-agricultural-floods
 - [Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories](https://oalarsen.com/papers/agentic-ai-architecture/): A causal study of 151 Java repositories showing agentic AI adoption leaves architectural smell counts essentially unchanged while code grows 12.8%; the apparent 6.7% drop in smell density is a denominator effect, not an architectural improvement.
+  - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+  - Venue: Euromicro SEAA 2026
+  - Year: 2027
+  - Status: Published
+  - BibTeX: https://oalarsen.com/papers/agentic-ai-architecture/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/agentic-ai-architecture/citation.csl.json
+  - RIS: https://oalarsen.com/papers/agentic-ai-architecture/citation.ris
   - Markdown: https://oalarsen.com/papers/agentic-ai-architecture/index.md
   - PDF: https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf
   - arXiv: https://arxiv.org/abs/2606.13298
   - DOI: https://doi.org/10.1007/978-3-032-36587-3_34
   - Code: https://github.com/Oliver1703dk/seaa2026-replication-package
-  - Zenodo: https://doi.org/10.5281/zenodo.20510047
 - [Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus](https://oalarsen.com/papers/flood-detection/): A deployed edge architecture for standing-water detection that uses an FSM to trade accuracy, latency, and energy across inference tiers, outperforming static baselines while using less energy than always-offload policies.
+  - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+  - Venue: IEEE ICSA 2026
+  - Year: 2026
+  - Status: Published
+  - BibTeX: https://oalarsen.com/papers/flood-detection/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/flood-detection/citation.csl.json
+  - RIS: https://oalarsen.com/papers/flood-detection/citation.ris
   - Markdown: https://oalarsen.com/papers/flood-detection/index.md
   - PDF: https://oalarsen.com/papers/flood-detection/paper.pdf
   - arXiv: https://arxiv.org/abs/2604.03308
   - DOI: https://doi.org/10.1109/icsa-c68850.2026.00016
   - Code: https://github.com/Oliver1703dk/flood_detection_system
 - [RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems](https://oalarsen.com/papers/rad-ai/): A backward-compatible extension of arc42 and C4 for AI-augmented ecosystems, increasing EU AI Act Annex IV documentation addressability from ~36% to ~93%, validated on Uber Michelangelo and Netflix Metaflow.
+  - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+  - Venue: ANGE 2026 Workshop at IEEE ICSA 2026
+  - Year: 2026
+  - Status: Published
+  - BibTeX: https://oalarsen.com/papers/rad-ai/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/rad-ai/citation.csl.json
+  - RIS: https://oalarsen.com/papers/rad-ai/citation.ris
   - Markdown: https://oalarsen.com/papers/rad-ai/index.md
   - PDF: https://oalarsen.com/papers/rad-ai/paper.pdf
   - arXiv: https://arxiv.org/abs/2603.28735
   - DOI: https://doi.org/10.1109/icsa-c68850.2026.00054
   - Code: https://github.com/Oliver1703dk/RAD-AI
 - [BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure](https://oalarsen.com/papers/bitsov/): An eight-layer Bitcoin-native protocol stack for sovereign internet infrastructure, featuring payment-gated messaging, timechain-locked contracts, and a self-sustaining economic flywheel.
+  - Authors: Oliver Aleksander Larsen, Rasmus Thorsen Larsen, Mahyar T. Moghaddam
+  - Venue: BlockArch 2026 Workshop at IEEE ICSA 2026
+  - Year: 2026
+  - Status: Published
+  - BibTeX: https://oalarsen.com/papers/bitsov/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/bitsov/citation.csl.json
+  - RIS: https://oalarsen.com/papers/bitsov/citation.ris
   - Markdown: https://oalarsen.com/papers/bitsov/index.md
   - PDF: https://oalarsen.com/papers/bitsov/paper.pdf
   - arXiv: https://arxiv.org/abs/2603.28727
   - DOI: https://doi.org/10.1109/icsa-c68850.2026.00060
-- [SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability](https://oalarsen.com/papers/sagai-mid/): A FastAPI middleware that uses LLMs to resolve schema mismatches at runtime, achieving 0.90 pass@1 across 10 interoperability scenarios, with CODEGEN outperforming DIRECT and the cheapest model being the most accurate.
+- [SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability](https://oalarsen.com/papers/sagai-mid/): At IEEE ICSA 2026, SAGAI-MID resolves schema mismatches at runtime. Across 10 scenarios, CODEGEN averaged 0.83 pass@1 versus 0.77 for DIRECT.
+  - Authors: Oliver Aleksander Larsen, Mahyar T. Moghaddam
+  - Venue: SAGAI 2026 Workshop at IEEE ICSA 2026
+  - Year: 2026
+  - Status: Published
+  - BibTeX: https://oalarsen.com/papers/sagai-mid/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/sagai-mid/citation.csl.json
+  - RIS: https://oalarsen.com/papers/sagai-mid/citation.ris
   - Markdown: https://oalarsen.com/papers/sagai-mid/index.md
   - PDF: https://oalarsen.com/papers/sagai-mid/paper.pdf
   - arXiv: https://arxiv.org/abs/2603.28731
   - DOI: https://doi.org/10.1109/icsa-c68850.2026.00090
   - Code: https://github.com/Oliver1703dk/sagai-mid
 - [Hybrid Large-Language-Model Meal Recommender System for Athletes: A Short Communication](https://oalarsen.com/papers/meal-recommender/): A hybrid LLM recommender for CarboPlanner that combines in-context learning with LoRA fine-tuned Mistral-7B, achieving 46.7% accuracy and 100% format adherence, outperforming ICL-only and random baselines.
+  - Authors: Oliver Aleksander Larsen, Vinay Chakravarthi Gogineni
+  - Venue: SSRN
+  - Year: 2026
+  - Status: SSRN preprint
+  - BibTeX: https://oalarsen.com/papers/meal-recommender/citation.bib
+  - CSL-JSON: https://oalarsen.com/papers/meal-recommender/citation.csl.json
+  - RIS: https://oalarsen.com/papers/meal-recommender/citation.ris
   - Markdown: https://oalarsen.com/papers/meal-recommender/index.md
   - DOI: https://doi.org/10.2139/ssrn.6233133
   - SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6233133
@@ -78,7 +145,7 @@
 - Enterprise Agent Substrates and Multi-Agent Systems
 
 ## Projects
-- CarboPlanner: Sports nutrition startup. Co-founded and helped raise 1,090,000 DKK. Built a full-stack platform with React, Flutter, NestJS, and MongoDB for personalized macro tracking and meal planning.
+- CarboPlanner: Sports nutrition startup. Co-founded and raised 1,090,000 DKK. Built a full-stack platform with React, Flutter, NestJS, and MongoDB for personalized macro tracking and meal planning.
 - Hybrid LLM Meal Recommender: Hybrid LLM recommender integrated into CarboPlanner. Combines in-context learning with LoRA/PEFT fine-tuned Mistral-7B for personalized athlete meal planning. 46.7% accuracy, 100% format adherence. Published on SSRN.
 - Flood Detection System: 2024-2025. Built an edge architecture for standing-water detection in agricultural fields. It ran YOLO models on Raspberry Pi + Jetson AGX Orin with FSM-based orchestration over MQTT.
 - Stock Analysis System: Multi-agent LLM trading system with autonomous analysis pipelines. Built with Next.js frontend, Flask backend, MongoDB, Celery task queue, and Redis.

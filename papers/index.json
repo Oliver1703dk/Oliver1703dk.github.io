@@ -1,0 +1,194 @@
+[
+  {
+    "id": "agentic-company-os",
+    "title": "The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "AGENTICS 2026 (IJCCI)",
+    "year": 2026,
+    "status": "Presented",
+    "doi": null,
+    "arxiv": "2609.13334",
+    "urls": {
+      "page": "https://oalarsen.com/papers/agentic-company-os/",
+      "pdf": "https://oalarsen.com/papers/agentic-company-os/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/agentic-company-os/index.md",
+      "bibtex": "https://oalarsen.com/papers/agentic-company-os/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/agentic-company-os/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/agentic-company-os/citation.ris"
+    }
+  },
+  {
+    "id": "nostr-agent",
+    "title": "NostrAgent: A Decentralized Identity and Delegation Architecture for Sovereign Agentic Systems",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "AGENTICS 2026 (IJCCI)",
+    "year": 2026,
+    "status": "Presented",
+    "doi": null,
+    "arxiv": "2609.22944",
+    "urls": {
+      "page": "https://oalarsen.com/papers/nostr-agent/",
+      "pdf": "https://oalarsen.com/papers/nostr-agent/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/nostr-agent/index.md",
+      "bibtex": "https://oalarsen.com/papers/nostr-agent/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/nostr-agent/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/nostr-agent/citation.ris"
+    }
+  },
+  {
+    "id": "persona-as-configuration",
+    "title": "Persona-as-Configuration: Generative Stakeholder Reporting for Agricultural Floods",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Tiziano Santilli",
+      "Francesco Daghero",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "CASA 2026 Workshop at ECSA 2026",
+    "year": 2027,
+    "status": "Published",
+    "doi": "10.1007/978-3-032-39143-8_12",
+    "arxiv": "2607.17774",
+    "urls": {
+      "page": "https://oalarsen.com/papers/persona-as-configuration/",
+      "pdf": "https://oalarsen.com/papers/persona-as-configuration/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/persona-as-configuration/index.md",
+      "bibtex": "https://oalarsen.com/papers/persona-as-configuration/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/persona-as-configuration/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/persona-as-configuration/citation.ris"
+    }
+  },
+  {
+    "id": "agentic-ai-architecture",
+    "title": "Mining Architectural Quality Under Agentic AI Adoption: A Causal Study of Java Repositories",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "Euromicro SEAA 2026",
+    "year": 2027,
+    "status": "Published",
+    "doi": "10.1007/978-3-032-36587-3_34",
+    "arxiv": "2606.13298",
+    "urls": {
+      "page": "https://oalarsen.com/papers/agentic-ai-architecture/",
+      "pdf": "https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/agentic-ai-architecture/index.md",
+      "bibtex": "https://oalarsen.com/papers/agentic-ai-architecture/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/agentic-ai-architecture/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/agentic-ai-architecture/citation.ris"
+    }
+  },
+  {
+    "id": "flood-detection",
+    "title": "Edge-Based Standing-Water Detection via FSM-Guided Tiering and Multi-Model Consensus",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "IEEE ICSA 2026",
+    "year": 2026,
+    "status": "Published",
+    "doi": "10.1109/icsa-c68850.2026.00016",
+    "arxiv": "2604.03308",
+    "urls": {
+      "page": "https://oalarsen.com/papers/flood-detection/",
+      "pdf": "https://oalarsen.com/papers/flood-detection/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/flood-detection/index.md",
+      "bibtex": "https://oalarsen.com/papers/flood-detection/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/flood-detection/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/flood-detection/citation.ris"
+    }
+  },
+  {
+    "id": "rad-ai",
+    "title": "RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "ANGE 2026 Workshop at IEEE ICSA 2026",
+    "year": 2026,
+    "status": "Published",
+    "doi": "10.1109/icsa-c68850.2026.00054",
+    "arxiv": "2603.28735",
+    "urls": {
+      "page": "https://oalarsen.com/papers/rad-ai/",
+      "pdf": "https://oalarsen.com/papers/rad-ai/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/rad-ai/index.md",
+      "bibtex": "https://oalarsen.com/papers/rad-ai/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/rad-ai/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/rad-ai/citation.ris"
+    }
+  },
+  {
+    "id": "bitsov",
+    "title": "BitSov: A Composable Bitcoin-Native Architecture for Sovereign Internet Infrastructure",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Rasmus Thorsen Larsen",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "BlockArch 2026 Workshop at IEEE ICSA 2026",
+    "year": 2026,
+    "status": "Published",
+    "doi": "10.1109/icsa-c68850.2026.00060",
+    "arxiv": "2603.28727",
+    "urls": {
+      "page": "https://oalarsen.com/papers/bitsov/",
+      "pdf": "https://oalarsen.com/papers/bitsov/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/bitsov/index.md",
+      "bibtex": "https://oalarsen.com/papers/bitsov/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/bitsov/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/bitsov/citation.ris"
+    }
+  },
+  {
+    "id": "sagai-mid",
+    "title": "SAGAI-MID: A Generative AI-Driven Middleware for Dynamic Runtime Interoperability",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Mahyar T. Moghaddam"
+    ],
+    "venue": "SAGAI 2026 Workshop at IEEE ICSA 2026",
+    "year": 2026,
+    "status": "Published",
+    "doi": "10.1109/icsa-c68850.2026.00090",
+    "arxiv": "2603.28731",
+    "urls": {
+      "page": "https://oalarsen.com/papers/sagai-mid/",
+      "pdf": "https://oalarsen.com/papers/sagai-mid/paper.pdf",
+      "markdown": "https://oalarsen.com/papers/sagai-mid/index.md",
+      "bibtex": "https://oalarsen.com/papers/sagai-mid/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/sagai-mid/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/sagai-mid/citation.ris"
+    }
+  },
+  {
+    "id": "meal-recommender",
+    "title": "Hybrid Large-Language-Model Meal Recommender System for Athletes: A Short Communication",
+    "authors": [
+      "Oliver Aleksander Larsen",
+      "Vinay Chakravarthi Gogineni"
+    ],
+    "venue": "SSRN",
+    "year": 2026,
+    "status": "SSRN preprint",
+    "doi": "10.2139/ssrn.6233133",
+    "arxiv": null,
+    "urls": {
+      "page": "https://oalarsen.com/papers/meal-recommender/",
+      "pdf": null,
+      "markdown": "https://oalarsen.com/papers/meal-recommender/index.md",
+      "bibtex": "https://oalarsen.com/papers/meal-recommender/citation.bib",
+      "cslJson": "https://oalarsen.com/papers/meal-recommender/citation.csl.json",
+      "ris": "https://oalarsen.com/papers/meal-recommender/citation.ris"
+    }
+  }
+]
