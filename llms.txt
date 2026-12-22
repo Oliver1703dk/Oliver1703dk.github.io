@@ -2,11 +2,13 @@
 
 > Software architecture researcher at the University of Southern Denmark (SDU).
 > 4 papers at IEEE ICSA 2026, 1 paper at Euromicro SEAA 2026, 1 paper at CASA (ECSA 2026), 2 papers at AGENTICS 2026 (IJCCI), 1 paper on SSRN.
-> Last updated: 2026-12-20
+> Last updated: 2026-12-22
 
 ## Pages
 - [Home](https://oalarsen.com/): Personal homepage with bio, news, and selected publications
+  - Markdown: https://oalarsen.com/index.md
 - [Publications](https://oalarsen.com/publications/): All 9 research papers
+  - Markdown: https://oalarsen.com/publications/index.md
 - [Projects](https://oalarsen.com/projects/): Software projects including CarboPlanner
 - [Blog](https://oalarsen.com/blog/): Writing about what Oliver is doing and thought-provoking ideas
 - [Self-Architecting Systems](https://oalarsen.com/blog/self-architecting-systems/): A vision of a shift: if agents can change structure continuously, architecture stops being a drawing you finish and becomes a control loop. The human designs the envelope, not the structure.
