@@ -1,6 +1,6 @@
 # Oliver Aleksander Larsen - Software Architecture Researcher
 
-> Last updated: 2026-12-22
+> Last updated: 2026-12-27
 
 > Software architecture researcher at the University of Southern Denmark (SDU)
 > studying how architecture adapts when AI becomes both a design tool and a
@@ -11,6 +11,7 @@
 - Publications: https://oalarsen.com/publications/
 - Projects: https://oalarsen.com/projects/
 - Blog: https://oalarsen.com/blog/
+- Everything Physics Allows: https://oalarsen.com/blog/everything-physics-allows/
 - Self-Architecting Systems: https://oalarsen.com/blog/self-architecting-systems/
 - The Death of the Application: https://oalarsen.com/blog/death-of-the-application/
 - CV: https://oalarsen.com/cv/
@@ -19,6 +20,13 @@
 Oliver Aleksander Larsen is an MSc Software Engineering student at the University of Southern Denmark, supervised by Mahyar T. Moghaddam. His research covers edge computing, AI governance (EU AI Act), blockchain architecture, LLM middleware, and causal studies of AI-assisted development. He co-founded CarboPlanner, a sports nutrition startup that raised 1,090,000 DKK.
 
 ## Blog
+
+### Everything Physics Allows
+- Date: 27 December 2026
+- URL: https://oalarsen.com/blog/everything-physics-allows/
+- Markdown: https://oalarsen.com/blog/everything-physics-allows/index.md
+
+A vision of the singularity: AI is already helping to build better AI, including autonomous AI, and each improvement makes the next one arrive sooner. AI helping with research, automated labs, medicine, materials, energy, space, and brain-computer interfaces have started too. More and more solvable problems get solved, including ones that need physical experiments, in simulation or in the physical world, until potentially everything the laws of physics do not forbid gets done. Working idea, not a research result.
 
 ### Self-Architecting Systems
 - Date: 29 August 2026
