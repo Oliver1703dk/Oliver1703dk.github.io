@@ -32,3 +32,5 @@ The one that bothers me more is literacy. If the loop is competent, people stop 
 I am not trying to turn this into a framework. I think the research problem of the next decade is not how to architect systems with AI. It is how to architect the architect.
 
 Most systems today are still designed by people, once, and then operated. This is a vision of the shift, not a map of the present. The question I cannot shake is whether we keep treating architecture as a drawing we finish, while the drawing is about to start drawing itself.
+
+More blog posts: [Everything Physics Allows](https://oalarsen.com/blog/everything-physics-allows/) · [The Death of the Application](https://oalarsen.com/blog/death-of-the-application/)

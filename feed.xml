@@ -5,7 +5,7 @@
   <link href="https://oalarsen.com/feed.xml" rel="self"/>
   <link href="https://oalarsen.com/"/>
   <id>https://oalarsen.com/</id>
-  <updated>2026-12-27T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <author>
     <name>Oliver Aleksander Larsen</name>
     <uri>https://oalarsen.com/</uri>
@@ -15,7 +15,7 @@
     <link href="https://oalarsen.com/blog/everything-physics-allows/" rel="alternate"/>
     <id>https://oalarsen.com/blog/everything-physics-allows/</id>
     <published>2026-12-27T00:00:00Z</published>
-    <updated>2026-12-27T00:00:00Z</updated>
+    <updated>2026-12-29T00:00:00Z</updated>
     <summary>A vision of the singularity: AI is already helping to build better AI, and the loop keeps speeding up until only physics can tell us no.</summary>
     <author>
       <name>Oliver Aleksander Larsen</name>
@@ -27,7 +27,7 @@
     <link href="https://oalarsen.com/blog/self-architecting-systems/" rel="alternate"/>
     <id>https://oalarsen.com/blog/self-architecting-systems/</id>
     <published>2026-08-29T00:00:00Z</published>
-    <updated>2026-12-27T00:00:00Z</updated>
+    <updated>2026-12-29T00:00:00Z</updated>
     <summary>A vision of a shift: if agents can change structure continuously, architecture stops being a drawing you finish and becomes a control loop. The human designs the envelope, not the structure.</summary>
     <author>
       <name>Oliver Aleksander Larsen</name>
@@ -39,7 +39,7 @@
     <link href="https://oalarsen.com/blog/death-of-the-application/" rel="alternate"/>
     <id>https://oalarsen.com/blog/death-of-the-application/</id>
     <published>2026-08-26T00:00:00Z</published>
-    <updated>2026-12-27T00:00:00Z</updated>
+    <updated>2026-12-29T00:00:00Z</updated>
     <summary>A vision of a paradigm shift: if agentic coding tools make working software cheap, the application stops being the product. What lasts is protocols, data, and identity.</summary>
     <author>
       <name>Oliver Aleksander Larsen</name>
@@ -73,7 +73,7 @@
     <link href="https://oalarsen.com/papers/nostr-agent/" rel="alternate"/>
     <id>https://oalarsen.com/papers/nostr-agent/</id>
     <published>2026-09-01T00:00:00Z</published>
-    <updated>2026-12-27T00:00:00Z</updated>
+    <updated>2026-12-29T00:00:00Z</updated>
     <summary>Autonomous AI agents increasingly act across organizational boundaries on behalf of human operators: they invoke third-party services, delegate subtasks to other agents, and pay for metered resources. Deploying such agents safely requires five capabilities that today live in separate systems: persistent identity, scoped delegation, peer trust, discovery, and payment. Existing approaches root these in centralized authorities or cover only subsets, so authority, trust, and payment fracture exactly where autonomy needs continuity: when a key rotates or a delegation must be revoked. We present NostrAgent, a decentralized architecture that unifies all five over Nostr relays using three custom event kinds: Kind 38100 identity declarations authenticated by BIP340 Schnorr signatures with pre-rotation commitments, Kind 38101 scoped delegation chains whose every hop verifiably narrows granted capabilities, and Kind 38102 peer attestations forming a Sybil-deterrent trust graph, with Lightning HTTP 402 (L402) binding payment to agent identity. Identity remains operator-sovereign without any registration authority; relays are substitutable transport rather than a trust root; and every authorization decision is replayable offline from signed events. We evaluate a Python prototype with a mixed-method design: ATAM quality analysis with a two-round mini-Delphi panel, STRIDE threat modeling across three trust boundaries, eleven benchmarks with non-parametric statistics, and 19 failure modes. Results show sub-millisecond offline verification, linear delegation-chain scaling, and Lightning-settled L402 at 157 ms median on regtest. 17 of 19 failure modes pass empirically, one is bounded analytically, and one is disclosed as an architectural limitation. NostrAgent demonstrates an auditable prototype substrate for trustworthy agentic systems without centralized trust roots.</summary>
     <author>
       <name>Oliver Aleksander Larsen</name>
@@ -124,7 +124,7 @@
     <link href="https://oalarsen.com/papers/agentic-ai-architecture/" rel="alternate"/>
     <id>https://oalarsen.com/papers/agentic-ai-architecture/</id>
     <published>2026-08-29T00:00:00Z</published>
-    <updated>2026-12-27T00:00:00Z</updated>
+    <updated>2026-12-29T00:00:00Z</updated>
     <summary>AI coding tools are now used by a majority of developers, and agentic use of these tools has popularized the practice colloquially called &quot;vibe coding&quot;. Yet causal evidence on their effect on software architecture is scarce. Prior causal work has measured code-level outcomes (complexity, static analysis warnings); whether such degradation propagates to architecture-level outcomes remains unknown. We mine 151 open-source Java repositories, 74 with detectable agentic AI adoption (identified via configuration files and Co-Authored-By commit trailers) and 77 propensity-matched controls, across a 13-month per-repository window yielding 1,811 monthly Arcan snapshots. We estimate the causal effect of adoption on architectural smell density (ASD) with a staggered difference-in-differences design and the Borusyak imputation estimator, applying a causal design recently used for code-level metrics to the architecture level. Total smell counts are essentially unchanged (+1.1%, p=0.82) while lines of code grow +12.8% (p=0.003); the resulting 6.7% ASD decline (p=0.004) is therefore a denominator effect rather than an architectural improvement. Per-type estimates and robustness checks (wild cluster bootstrap, Lee bounds, stale-observation sensitivity) corroborate the pattern; pre-trends are flat (Wald p=0.90), consistent with parallel trends. Density-normalized outcomes can mislead when treatment affects system size: raw counts and explicit decomposition are required for causal mining studies of AI tool adoption. The complete replication package, including the curated 151-repository monthly panel, is publicly available.</summary>
     <author>
       <name>Oliver Aleksander Larsen</name>

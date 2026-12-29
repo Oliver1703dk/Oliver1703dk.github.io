@@ -34,3 +34,5 @@ If this vision is even half right, a lot of the objects architects treat as sacr
 The work then is not designing the application. It is designing the substrate. Isolation so you can throw the program away. Replay so you can trust what it did. A protocol two throwaway programs can share. A data layer you would still trust after the process is gone.
 
 Most software today is still an application. This is a vision of the shift, not a map of the present. I think agentic coding tools are making a different shape cheap enough to take seriously. The question I cannot shake is whether architecture keeps polishing the long-lived object that is about to stop being the unit of software.
+
+More blog posts: [Everything Physics Allows](https://oalarsen.com/blog/everything-physics-allows/) · [Self-Architecting Systems](https://oalarsen.com/blog/self-architecting-systems/)

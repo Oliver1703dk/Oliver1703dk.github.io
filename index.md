@@ -25,8 +25,15 @@ Pages: [Home](https://oalarsen.com/) | [Publications](https://oalarsen.com/publi
 - **Flood Detection System** - 2024-2025. Built an edge architecture for standing-water detection in agricultural fields. It ran YOLO models on Raspberry Pi + Jetson AGX Orin with FSM-based orchestration over MQTT.
 - **Stock Analysis System** - Multi-agent LLM trading system with autonomous analysis pipelines. Built with Next.js frontend, Flask backend, MongoDB, Celery task queue, and Redis.
 
+## Blog
+
+- [Everything Physics Allows](https://oalarsen.com/blog/everything-physics-allows/) (27 December 2026) - A vision of the singularity: AI is already helping to build better AI, and the loop keeps speeding up until only physics can tell us no.
+- [Self-Architecting Systems](https://oalarsen.com/blog/self-architecting-systems/) (29 August 2026) - If agents can change structure continuously, architecture stops being a finished drawing and becomes a control loop. Humans design the envelope.
+- [The Death of the Application](https://oalarsen.com/blog/death-of-the-application/) (26 August 2026) - If agentic coding tools make working software cheap, the application stops being the product. What lasts is protocols, data, and identity.
+
 ## Profiles
 
 - ORCID: https://orcid.org/0009-0003-6944-2560
 - Google Scholar: https://scholar.google.com/citations?user=G4gO0XoAAAAJ
+- OpenAlex: https://openalex.org/A5125977320
 - GitHub: https://github.com/Oliver1703dk

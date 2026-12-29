@@ -44,3 +44,5 @@ I do not know which of these gets there first. I suspect the most important item
 Being hard has always been a good reason for a problem to stay unsolved. I think it is becoming a temporary one.
 
 All of this looks small today, the way the start of a curve always does. But it has started, and every part of it helps the other parts go faster. The question I cannot shake is what we will choose to do when the only thing left to tell us no is physics.
+
+More blog posts: [Self-Architecting Systems](https://oalarsen.com/blog/self-architecting-systems/) · [The Death of the Application](https://oalarsen.com/blog/death-of-the-application/)

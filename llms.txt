@@ -2,7 +2,7 @@
 
 > Software architecture researcher at the University of Southern Denmark (SDU).
 > 4 papers at IEEE ICSA 2026, 1 paper at Euromicro SEAA 2026, 1 paper at CASA (ECSA 2026), 2 papers at AGENTICS 2026 (IJCCI), 1 paper on SSRN.
-> Last updated: 2026-12-27
+> Last updated: 2026-12-29
 
 ## Pages
 - [Home](https://oalarsen.com/): Personal homepage with bio, news, and selected publications
@@ -161,5 +161,6 @@ Cite the arXiv preprints for AGENTICS while proceedings are forthcoming. Use the
 - Home: https://oalarsen.com/
 - ORCID: https://orcid.org/0009-0003-6944-2560
 - Google Scholar: https://scholar.google.com/citations?user=G4gO0XoAAAAJ
+- OpenAlex: https://openalex.org/A5125977320
 - GitHub: https://github.com/Oliver1703dk
 - LinkedIn: https://www.linkedin.com/in/oliver-larsen-b7bb89243/

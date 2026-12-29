@@ -115,7 +115,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/agentic-company-os/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-company-os/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-company-os/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.13334>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-company-os/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/agentic-company-os/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-company-os/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-company-os/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.13334>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-company-os/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/agentic-company-os/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -124,7 +124,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/agentic-company-os/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-company-os/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-company-os/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.13334>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-company-os/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/agentic-company-os/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-company-os/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-company-os/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.13334>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-company-os/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/agentic-company-os/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -151,7 +151,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/nostr-agent/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/nostr-agent/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/nostr-agent/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.22944>; rel=\"cite-as\", <https://oalarsen.com/papers/nostr-agent/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/nostr-agent/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/nostr-agent/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/nostr-agent/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.22944>; rel=\"cite-as\", <https://oalarsen.com/papers/nostr-agent/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/nostr-agent/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -160,7 +160,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/nostr-agent/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/nostr-agent/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/nostr-agent/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.22944>; rel=\"cite-as\", <https://oalarsen.com/papers/nostr-agent/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/nostr-agent/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/nostr-agent/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/nostr-agent/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://arxiv.org/abs/2609.22944>; rel=\"cite-as\", <https://oalarsen.com/papers/nostr-agent/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/nostr-agent/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -187,7 +187,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/persona-as-configuration/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/persona-as-configuration/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/persona-as-configuration/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-39143-8_12>; rel=\"cite-as\", <https://oalarsen.com/papers/persona-as-configuration/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/persona-as-configuration/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/persona-as-configuration/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/persona-as-configuration/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-39143-8_12>; rel=\"cite-as\", <https://oalarsen.com/papers/persona-as-configuration/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/persona-as-configuration/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -196,7 +196,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/persona-as-configuration/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/persona-as-configuration/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/persona-as-configuration/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-39143-8_12>; rel=\"cite-as\", <https://oalarsen.com/papers/persona-as-configuration/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/persona-as-configuration/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/persona-as-configuration/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/persona-as-configuration/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-39143-8_12>; rel=\"cite-as\", <https://oalarsen.com/papers/persona-as-configuration/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/persona-as-configuration/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -223,7 +223,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/agentic-ai-architecture/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-36587-3_34>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/agentic-ai-architecture/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-36587-3_34>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -232,7 +232,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/agentic-ai-architecture/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-36587-3_34>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/agentic-ai-architecture/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1007/978-3-032-36587-3_34>; rel=\"cite-as\", <https://oalarsen.com/papers/agentic-ai-architecture/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/agentic-ai-architecture/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -259,7 +259,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/flood-detection/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/flood-detection/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/flood-detection/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00016>; rel=\"cite-as\", <https://oalarsen.com/papers/flood-detection/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/flood-detection/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/flood-detection/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/flood-detection/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00016>; rel=\"cite-as\", <https://oalarsen.com/papers/flood-detection/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/flood-detection/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -268,7 +268,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/flood-detection/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/flood-detection/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/flood-detection/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00016>; rel=\"cite-as\", <https://oalarsen.com/papers/flood-detection/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/flood-detection/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/flood-detection/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/flood-detection/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00016>; rel=\"cite-as\", <https://oalarsen.com/papers/flood-detection/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/flood-detection/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -295,7 +295,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/rad-ai/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/rad-ai/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/rad-ai/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00054>; rel=\"cite-as\", <https://oalarsen.com/papers/rad-ai/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/rad-ai/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/rad-ai/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/rad-ai/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00054>; rel=\"cite-as\", <https://oalarsen.com/papers/rad-ai/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/rad-ai/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -304,7 +304,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/rad-ai/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/rad-ai/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/rad-ai/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00054>; rel=\"cite-as\", <https://oalarsen.com/papers/rad-ai/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/rad-ai/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/rad-ai/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/rad-ai/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00054>; rel=\"cite-as\", <https://oalarsen.com/papers/rad-ai/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/rad-ai/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -331,7 +331,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/bitsov/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/bitsov/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/bitsov/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00060>; rel=\"cite-as\", <https://oalarsen.com/papers/bitsov/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/bitsov/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/bitsov/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/bitsov/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00060>; rel=\"cite-as\", <https://oalarsen.com/papers/bitsov/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/bitsov/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -340,7 +340,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/bitsov/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/bitsov/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/bitsov/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00060>; rel=\"cite-as\", <https://oalarsen.com/papers/bitsov/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/bitsov/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/bitsov/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/bitsov/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00060>; rel=\"cite-as\", <https://oalarsen.com/papers/bitsov/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/bitsov/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -367,7 +367,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/sagai-mid/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/sagai-mid/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/sagai-mid/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00090>; rel=\"cite-as\", <https://oalarsen.com/papers/sagai-mid/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/sagai-mid/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/sagai-mid/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/sagai-mid/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00090>; rel=\"cite-as\", <https://oalarsen.com/papers/sagai-mid/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/sagai-mid/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -376,7 +376,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/sagai-mid/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/sagai-mid/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/sagai-mid/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00090>; rel=\"cite-as\", <https://oalarsen.com/papers/sagai-mid/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
+          "value": "<https://oalarsen.com/papers/sagai-mid/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/sagai-mid/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/sagai-mid/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.1109/icsa-c68850.2026.00090>; rel=\"cite-as\", <https://oalarsen.com/papers/sagai-mid/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://orcid.org/0000-0001-5028-7546>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\", <https://oalarsen.com/papers/sagai-mid/paper.pdf>; rel=\"item\"; type=\"application/pdf\""
         }
       ]
     },
@@ -394,7 +394,7 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/meal-recommender/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/meal-recommender/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/meal-recommender/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.2139/ssrn.6233133>; rel=\"cite-as\""
+          "value": "<https://oalarsen.com/papers/meal-recommender/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/meal-recommender/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/meal-recommender/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.2139/ssrn.6233133>; rel=\"cite-as\", <https://oalarsen.com/papers/meal-recommender/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\""
         }
       ]
     },
@@ -403,7 +403,79 @@
       "headers": [
         {
           "key": "Link",
-          "value": "<https://oalarsen.com/papers/meal-recommender/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/meal-recommender/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/meal-recommender/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.2139/ssrn.6233133>; rel=\"cite-as\""
+          "value": "<https://oalarsen.com/papers/meal-recommender/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://oalarsen.com/papers/meal-recommender/citation.bib>; rel=\"describedby\"; type=\"application/x-bibtex\", <https://oalarsen.com/papers/meal-recommender/citation.csl.json>; rel=\"describedby\"; type=\"application/vnd.citationstyles.csl+json\", <https://doi.org/10.2139/ssrn.6233133>; rel=\"cite-as\", <https://oalarsen.com/papers/meal-recommender/citation.ris>; rel=\"describedby\"; type=\"application/x-research-info-systems\", <https://orcid.org/0009-0003-6944-2560>; rel=\"author\", <https://schema.org/ScholarlyArticle>; rel=\"type\", <https://schema.org/AboutPage>; rel=\"type\""
+        }
+      ]
+    },
+    {
+      "source": "/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/publications/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/publications/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/cv/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/cv/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/projects/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/projects/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/blog/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/blog/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/blog/everything-physics-allows/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/blog/everything-physics-allows/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/blog/self-architecting-systems/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/blog/self-architecting-systems/>; rel=\"canonical\""
+        }
+      ]
+    },
+    {
+      "source": "/blog/death-of-the-application/index.md",
+      "headers": [
+        {
+          "key": "Link",
+          "value": "<https://oalarsen.com/blog/death-of-the-application/>; rel=\"canonical\""
         }
       ]
     }
